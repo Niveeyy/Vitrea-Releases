@@ -59,13 +59,22 @@ Pick a folder, select the songs and change artist, album, year, genre and cover 
 
 <p align="center"><img src="images/album.webp" alt="Album editor with several songs selected" width="88%"></p>
 
+## More than a viewer
+
+- **PDF and ZIP:** read PDF files and look into ZIP files without unpacking them first.
+- **Screenshots and text recognition:** capture an area, a window or the screen, and copy the text out of pictures and PDF pages.
+- **Many pictures at once:** convert or resize a whole selection in one go.
+- **MIDI:** play MIDI files and create them from recordings. Single instruments work best.
+- **Quick preview (test version):** select a file in File Explorer and press the space bar. Off by default, switch it on in the settings.
+
 ## Everything at a glance
 
 | | |
 |---|---|
 | **Pictures** | JPG, PNG, GIF, WebP, HEIC¹, AVIF, JPEG XL, SVG, PSD, TIFF, EXR, camera RAW¹ and more |
 | **Videos** | MP4, MKV, MOV, WebM, AVI, WMV, FLV, MPG, TS and more, with HDR conversion |
-| **Music** | MP3, FLAC, M4A, OGG, Opus, WAV, WMA, AIFF, WavPack and more |
+| **Music** | MP3, FLAC, M4A, OGG, Opus, WAV, WMA, AIFF, WavPack, MIDI and more |
+| **Documents** | PDF, ZIP |
 | **Look** | Light, dark or like Windows |
 | **Languages** | English and German |
 | **Updates** | Automatic, installed once all windows are closed. Can be switched off. |
@@ -93,6 +102,10 @@ Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings l
 - **Ansehen und abspielen:** Der Inhalt füllt das Fenster, die Bedienleisten schweben darüber und blenden sich aus. Fast alle gängigen Formate laufen ohne Zusatzprogramme, Videos über die Grafikkarte.
 - **Bearbeiten:** Bilder zuschneiden, drehen, anpassen und beschriften. Videos und Musik kürzen, Teile herausschneiden, Tempo und Lautstärke ändern. Das Original wird erst ersetzt, wenn du es bestätigst.
 - **Alben aufräumen:** Künstler, Album, Jahr, Genre und Cover für viele Lieder auf einmal ändern. Der Ton bleibt unverändert.
+- **PDF, ZIP und MIDI:** PDF-Dateien lesen, in ZIP-Dateien hineinschauen, MIDI-Dateien abspielen und aus Aufnahmen erstellen.
+- **Screenshots und Texterkennung:** Bereich, Fenster oder Bildschirm aufnehmen und Text aus Bildern und PDF-Seiten kopieren.
+- **Viele Bilder auf einmal** umwandeln oder verkleinern.
+- **Vorschau mit der Leertaste (Testversion):** Datei im Explorer auswählen und Leertaste drücken. In den Einstellungen einschaltbar.
 - **RTX:** Auf NVIDIA-RTX-Karten schaltet ein Knopf RTX Video Super Resolution und flüssige Zwischenbilder ein.
 - **Hell, dunkel oder wie Windows**, auf Deutsch und Englisch.
 
@@ -100,4 +113,4 @@ Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings l
 
 ---
 
-<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1. All licence texts are installed with the app in the folder "Licenses". The pictures, video and songs shown here were generated for this page.</sub>
+<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). All licence texts are installed with the app in the folder "Licenses". The pictures, video and songs shown here were generated for this page.</sub>
