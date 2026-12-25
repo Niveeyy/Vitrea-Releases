@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows_11-2E8BFF?style=for-the-badge&logoColor=white" alt="Download for Windows 11" height="44"></a>
+  <a href="#vitrea-for-linux-test-version"><img src="https://img.shields.io/badge/Linux_(test_version)-555555?style=for-the-badge&logo=linux&logoColor=white" alt="Linux test version" height="44"></a>
 </p>
 
 <p align="center">
@@ -89,7 +90,22 @@ Pick a folder, select the songs and change artist, album, year, genre and cover 
 
 Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings like any other app.
 
-**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online to look for updates on this page, and you can turn that off.
+**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online to look for updates on this page, and you can turn that off. The Linux version never goes online.
+
+## Vitrea for Linux (test version)
+
+<p align="center"><img src="images/linux.webp" alt="Vitrea on Linux in the GNOME look and in the KDE look" width="88%"></p>
+
+View and edit pictures, videos and music, tidy up albums, read PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
+
+| Download | For | How to start |
+|---|---|---|
+| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/Vitrea-1.1.0-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
+| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/vitrea_1.1.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.1.0_amd64.deb` |
+
+**This is a test version.** It has been checked automatically on Debian, Ubuntu and Fedora, but not yet on a real Linux PC. On Wayland it runs through XWayland. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
+
+**Not available on Linux:** automatic updates, screenshots, text recognition, the quick preview with the space bar, the RTX features and saving as HEIC. Capture data such as date, camera and place is only kept when you save as JPEG.
 
 <br>
 
@@ -111,6 +127,17 @@ Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings l
 
 **Installieren:** **[Vitrea-win-Setup.exe](https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe)** herunterladen und öffnen, Administratorrechte sind nicht nötig. Windows kann vor einem unbekannten Herausgeber warnen, weil der Installer noch nicht signiert ist. Wenn du ihn von dieser Seite hast, wähle **Weitere Informationen** und dann **Trotzdem ausführen**. Updates kommen automatisch und lassen sich in den Einstellungen abschalten.
 
+### Vitrea für Linux (Testversion)
+
+Bilder, Videos und Musik ansehen und bearbeiten, Alben aufräumen, PDF und ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
+
+- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/Vitrea-1.1.0-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
+- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/vitrea_1.1.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.1.0_amd64.deb`
+
+Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, aber noch nicht auf einem echten Linux-PC. Unter Wayland läuft sie über XWayland. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
+
+**Unter Linux fehlen:** automatische Updates, Screenshots, Texterkennung, die Vorschau mit der Leertaste, die RTX-Funktionen und das Speichern als HEIC. Aufnahmedaten wie Datum, Kamera und Ort bleiben nur beim Speichern als JPEG erhalten.
+
 ---
 
-<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). All licence texts are installed with the app in the folder "Licenses". The pictures, video and songs shown here were generated for this page.</sub>
+<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). The Linux version also uses Avalonia, Skia, PDFium and ONNX Runtime. All licence texts come with the app, on Windows in the folder "Licenses" and on Linux in "Lizenzen". The pictures, video and songs shown here were generated for this page.</sub>
