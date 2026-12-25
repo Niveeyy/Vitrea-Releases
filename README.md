@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows_11-2E8BFF?style=for-the-badge&logoColor=white" alt="Download for Windows 11" height="44"></a>
+  <a href="#vitrea-for-mac-test-version"><img src="https://img.shields.io/badge/Mac_M1_or_newer_(test_version)-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Mac test version, M1 or newer" height="44"></a>
   <a href="#vitrea-for-linux-test-version"><img src="https://img.shields.io/badge/Linux_(test_version)-555555?style=for-the-badge&logo=linux&logoColor=white" alt="Linux test version" height="44"></a>
 </p>
 
@@ -107,6 +108,22 @@ View and edit pictures, videos and music, tidy up albums, read PDF files, look i
 
 **Not available on Linux:** automatic updates, screenshots, text recognition, the quick preview with the space bar, the RTX features and saving as HEIC. Capture data such as date, camera and place is only kept when you save as JPEG.
 
+## Vitrea for Mac (test version)
+
+> **Only for Macs with Apple silicon (M1 or newer).** It does not run on older Macs with an Intel processor.
+
+With Apple's Liquid Glass on macOS 26. Needs macOS 14 or newer.
+
+<p align="center"><img src="images/mac.webp" alt="Vitrea on a Mac with controls made of clear glass" width="80%"></p>
+
+1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.1.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
+2. Open Vitrea. macOS says it could not verify the app. Click **Done**, not **Move to Trash**.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Vitrea. Confirm with your password or Touch ID.
+
+You only do this once. Vitrea is free and not registered with Apple, because that costs money every year. The button disappears after about an hour. If it is gone, open Vitrea again.
+
+Almost everything from the Windows version is included, except the RTX functions and the space bar preview. It has only been tested automatically so far. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
+
 <br>
 
 ---
@@ -138,6 +155,16 @@ Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, ab
 
 **Unter Linux fehlen:** automatische Updates, Screenshots, Texterkennung, die Vorschau mit der Leertaste, die RTX-Funktionen und das Speichern als HEIC. Aufnahmedaten wie Datum, Kamera und Ort bleiben nur beim Speichern als JPEG erhalten.
 
+### Vitrea für den Mac (Testversion)
+
+**Läuft nur auf Macs mit Apple-Chip (M1 oder neuer)**, nicht auf älteren mit Intel-Prozessor. Braucht macOS 14 oder neuer, Liquid Glass gibt es ab macOS 26.
+
+1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.1.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
+2. Vitrea öffnen. macOS meldet, dass es die App nicht prüfen konnte. Auf **Fertig** klicken, nicht auf **In den Papierkorb legen**.
+3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Vitrea auf **Dennoch öffnen** klicken. Mit Passwort oder Touch ID bestätigen.
+
+Das ist nur einmal nötig. Vitrea ist kostenlos und nicht bei Apple angemeldet, weil das jedes Jahr Geld kostet. Der Knopf verschwindet nach etwa einer Stunde. Ist er weg, öffne Vitrea noch einmal. Die RTX-Funktionen und die Vorschau mit der Leertaste gibt es auf dem Mac nicht.
+
 ---
 
-<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). The Linux version also uses Avalonia, Skia, PDFium and ONNX Runtime. All licence texts come with the app, on Windows in the folder "Licenses" and on Linux in "Lizenzen". The pictures, video and songs shown here were generated for this page.</sub>
+<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). The Mac version uses <a href="https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz">FFmpeg 9.1</a>, built for Vitrea under the LGPL 2.1, and ONNX Runtime. The Linux version also uses Avalonia, Skia, PDFium and ONNX Runtime. All licence texts come with the app, on Windows in the folder "Licenses", on Linux in "Lizenzen" and on the Mac under "Licences" in the settings. The pictures, video and songs shown here were generated for this page.</sub>
