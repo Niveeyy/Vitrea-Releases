@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="images/hero.webp" alt="Vitrea showing two pictures, a video and a song, each in its own window" width="100%">
-</p>
+https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
 
 <h3 align="center">The photo viewer, video player and music player Windows 11 deserves.</h3>
 
@@ -16,6 +14,10 @@
 
 <p align="center">
   <a href="#deutsch">Deutsche Beschreibung</a> · <a href="https://github.com/Niveeyy/Vitrea-Releases/releases">All versions</a>
+</p>
+
+<p align="center">
+  <img src="images/hero.webp" alt="Vitrea showing two pictures, a video and a song, each in its own window" width="100%">
 </p>
 
 <br>
