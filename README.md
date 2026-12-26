@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
+https://github.com/user-attachments/assets/0e72db55-dcf3-4606-9fe3-d63c1821ad6b
 
 <h3 align="center">The photo viewer, video player and music player Windows 11 deserves.</h3>
 
@@ -8,8 +8,8 @@ https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
 
 <p align="center">
   <a href="https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows_11-2E8BFF?style=for-the-badge&logoColor=white" alt="Download for Windows 11" height="44"></a>
-  <a href="#vitrea-for-mac-test-version"><img src="https://img.shields.io/badge/Mac_M1_or_newer_(test_version)-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Mac test version, M1 or newer" height="44"></a>
-  <a href="#vitrea-for-linux-test-version"><img src="https://img.shields.io/badge/Linux_(test_version)-555555?style=for-the-badge&logo=linux&logoColor=white" alt="Linux test version" height="44"></a>
+  <a href="#vitrea-for-mac-test-version"><img src="https://img.shields.io/badge/Mac_M1_or_newer_(test_version)-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Mac test version, M1 or newer" height="44"></a>
+  <a href="#vitrea-for-linux-test-version"><img src="https://img.shields.io/badge/Linux_(test_version)-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux test version" height="44"></a>
 </p>
 
 <p align="center">
@@ -21,21 +21,21 @@ https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
 </p>
 
 <p align="center">
-  <a href="#new-in-version-12">New in 1.2</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#install">Install</a>
+  <a href="#new-in-version-13">New in 1.3</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#install">Install</a>
 </p>
 
 <br>
 
-## New in version 1.2
+## New in version 1.3
 
-They are also in the test versions for Linux and Mac, with a few exceptions. [What works where](#what-works-where) shows the details.
+- **[Playlist](#playlist)** for your music, with shuffle, repeat and M3U files. Press **P** to open it.
+- **[Mini player](#mini-player)** that stays small while you do something else.
+- **[Equalizer](#equalizer)** for music and videos.
+- **[Find duplicate pictures](#find-duplicate-pictures)** in a folder and clear out the copies.
+- **[Instant screenshots](#screenshots)** on Windows: Ctrl + Alt + S captures the screen the moment you press it.
+- **Large photos open faster**, and many small things in playback, PDF pages, ZIP files and saving have been fixed.
 
-- **[Remove the background](#remove-the-background)** of a picture with an AI model that runs on your own PC.
-- **[Shrink videos](#shrink-videos-to-the-size-you-need)** to a size you choose, such as 10 MB.
-- **[Rotate, sort, merge and split PDF pages](#pdf-files)**, and save a single page with one click.
-- **[Resume videos](#resume-where-you-left-off)** where you left off.
-- **[Preview files with the space bar](#preview-with-the-space-bar)** in File Explorer, with an icon next to the clock (⌥ Space on the Mac, not on Linux).
-- **Arrow keys** now skip 5 seconds in videos and music and change the volume.
+The test versions for Linux and Mac have the playlist, the mini player, the equalizer and the search for duplicates too. [What works where](#what-works-where) shows the details.
 
 ## Your file. Nothing in the way.
 
@@ -75,7 +75,17 @@ The first time, Vitrea asks before it downloads the AI model (115 MB). After tha
   </tr>
 </table>
 
-**Screenshots:** capture an area, a window or the whole screen from the file menu, or with Ctrl + Alt + S once you switch that on in the settings.
+### Find duplicate pictures
+
+Vitrea searches a folder and shows the copies side by side, with the best version first. You decide what counts as a duplicate: only identical files, the same picture in another size or format, or similar shots as well.
+
+<p align="center"><img src="images/duplicates.webp" alt="Pairs of identical pictures side by side, each with the best version marked" width="100%"></p>
+
+**Select copies** marks everything except the best version, and it never picks pictures that are only similar. The search itself changes nothing. What you select goes to the Recycle Bin, and only after you confirm. You find it in the file menu under **Extras**.
+
+### Screenshots
+
+Capture an area, a window or the whole screen from the file menu, or with **Ctrl + Alt + S** once you switch that on in the settings. On Windows the screen is captured the moment you press the keys, so menus and quick moments don't get away. While the shortcut is on, a small helper waits next to the clock.
 
 Your original is only replaced after you confirm it, and only once the new file is finished and checked.
 
@@ -116,6 +126,23 @@ The background takes on the colours of the cover, and the waveform shows you whe
   <tr>
     <td valign="top"><b>Music with a face</b><br>MP3, FLAC, M4A, OGG, Opus, WAV and more, each song in its own window.</td>
     <td valign="top"><b>MIDI</b><br>Play MIDI files and create them from recordings. This works best with a single instrument or voice.</td>
+  </tr>
+</table>
+
+### Playlist
+
+Press **P** and the songs from the folder line up next to the player. Drag them into the order you like, add more, shuffle or repeat them. You can save the list as an M3U file and open it again later.
+
+<p align="center"><img src="images/playlist.webp" alt="Music player with the playlist open on the right" width="100%"></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/miniplayer.webp" alt="Mini player with cover, title and buttons"></td>
+    <td width="50%"><img src="images/equalizer.webp" alt="Equalizer with ten sliders"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a name="mini-player"></a>Mini player</b><br>Press <b>I</b> and the player shrinks to cover, title and the most important buttons, including previous and next song. It stays in front of your other windows.</td>
+    <td valign="top"><b><a name="equalizer"></a>Equalizer</b><br>Ten sliders and ready-made sounds, for music and videos in all windows. It only changes what you hear, your files stay as they are.</td>
   </tr>
 </table>
 
@@ -163,7 +190,9 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 | R, H, V | Rotate, mirror sideways, mirror upside down |
 | E | Edit |
 | T | Recognize text |
-| F, I | Full screen, picture in picture |
+| P | Show or hide the playlist |
+| Ctrl + Alt + S | Take a screenshot, once switched on in the settings (⌃⌥ S on the Mac, not on Linux) |
+| F, I | Full screen, picture in picture or mini player |
 | M, Ctrl + M | Mute this window, mute all others |
 | Ctrl + S, Ctrl + Shift + S | Save, save as |
 | Ctrl + Z, Ctrl + Y | Undo, redo |
@@ -187,18 +216,21 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 
 ## What works where
 
-All three are at version 1.2. Windows is the main version, Linux and Mac are test versions.
+All three are at version 1.3. Windows is the main version, Linux and Mac are test versions.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
 | View, play and edit pictures, videos and music | ✓ | ✓ | ✓ |
 | Albums, MIDI, ZIP, convert many pictures | ✓ | ✓ | ✓ |
+| Playlist, mini player and equalizer | ✓ | ✓ | ✓ |
+| Find duplicate pictures | ✓ | ✓ | ✓ |
 | Read PDF files | ✓ | ✓ | ✓ |
 | Rotate, sort, merge and split PDF pages | ✓ | ✓ | ✓ |
 | Remove the background | ✓ | ✓ | ✓ |
 | Shrink videos | ✓ | ✓ | ✓ |
 | Resume videos | ✓ | ✓ | ✓ |
 | Text recognition and screenshots | ✓ | – | ✓ |
+| Instant screenshot shortcut | ✓ | – | – |
 | Preview a selected file | Space bar | – | ⌥ Space |
 | RTX functions | ✓ | – | – |
 | Looks for updates | ✓ | ✓ | ✓ |
@@ -215,18 +247,18 @@ Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings l
 
 ## Vitrea for Linux (test version)
 
-<p align="center"><img src="images/linux.webp" alt="Vitrea on Linux in the GNOME look and in the KDE look" width="88%"></p>
+<p align="center"><img src="images/linux.webp" alt="Vitrea on Linux with the playlist and the search for duplicate pictures" width="88%"></p>
 
-View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
+View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, listen with a playlist, mini player and equalizer, find duplicate pictures, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
 
 | Download | For | How to start |
 |---|---|---|
-| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/Vitrea-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
-| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/vitrea_1.2.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.2.0_amd64.deb` |
+| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/Vitrea-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
+| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/vitrea_1.3.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.3.0_amd64.deb` |
 
 **This is a test version.** It has been checked automatically on Debian, Ubuntu and Fedora, but not yet on a real Linux PC. On Wayland it runs through XWayland. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
-**Updates:** Vitrea looks for new versions on this page once a day, and you can turn that off in the settings. The AppImage replaces itself, with the .deb package Vitrea tells you about the new version and installs it when you click the button and enter your password. If you have version 1.1.0, download 1.2 once by hand, because 1.1.0 can't look for updates yet.
+**Updates:** Vitrea looks for new versions on this page once a day, and you can turn that off in the settings. The AppImage replaces itself, with the .deb package Vitrea tells you about the new version and installs it when you click the button and enter your password. If you have version 1.1.0, download this version once by hand, because 1.1.0 can't look for updates yet.
 
 Removing a background needs about 3 GB of free memory.
 
@@ -240,19 +272,19 @@ With Apple's Liquid Glass on macOS 26. Needs macOS 14 or newer.
 
 <p align="center"><img src="images/mac.webp" alt="Vitrea on a Mac with controls made of clear glass" width="80%"></p>
 
-1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.2.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
+1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.3.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
 2. Open Vitrea. macOS says it could not verify the app. Click **Done**, not **Move to Trash**.
 3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Vitrea. Confirm with your password or Touch ID.
 
 You only do this once. Vitrea is free and not registered with Apple, because that costs money every year. The button disappears after about an hour. If it is gone, open Vitrea again.
 
-Everything from the Windows version is included, except the RTX functions. A few things are different on the Mac:
+Everything from the Windows version is included, except the RTX functions and the instant screenshot shortcut. A few things are different on the Mac:
 
 - **Preview:** select a file in the Finder and press **⌥ Space**. Switch it on in the settings. While it is on, a Vitrea icon sits in the menu bar.
 - **Shortcuts:** most use ⌘ instead of Ctrl, such as ⌘ E to save a PDF page. Screenshots are on ⌃⌥ S.
 - **Look:** choose clear glass, frosted glass or calm bars in the settings.
 
-If you have version 1.1.0, it updates itself. It has only been tested automatically so far, not by hand on a real Mac. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
+If you have an older version, it updates itself. It has only been tested automatically so far, not by hand on a real Mac. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 <br>
 
@@ -262,20 +294,25 @@ If you have version 1.1.0, it updates itself. It has only been tested automatica
 
 **Vitrea zeigt Fotos, Videos und Musik unter Windows 11, jede Datei in ihrem eigenen Fenster.** Kostenlos, ohne Konto und ohne Werbung. Deine Dateien bleiben auf deinem PC.
 
-### Neu in Version 1.2
+### Neu in Version 1.3
 
-- **Hintergrund entfernen:** Ein Klick stellt das Motiv frei. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (115 MB). Danach läuft alles ohne Internet, und deine Bilder verlassen den PC nie. Kanten lassen sich mit dem Pinsel nachbessern.
-- **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
-- **PDF-Seiten bearbeiten:** drehen, durch Ziehen sortieren, mehrere Dateien zusammenfügen und Seiten einzeln speichern. Die gezeigte Seite speicherst du mit Strg + E als eigene PDF.
-- **Weiterschauen:** Videos starten dort, wo du aufgehört hast. In den Einstellungen einschaltbar. Die Stellen bleiben auf deinem PC.
-- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar, dann liegt ein Symbol neben der Uhr. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux nicht.
-- **Pfeiltasten:** links und rechts springen bei Videos und Musik 5 Sekunden, hoch und runter ändern die Lautstärke. Mit Umschalt wechselst du die Datei.
+- **Wiedergabeliste:** Mit P öffnest du die Liste, und die Lieder des Ordners stehen schon drin. Reihenfolge ändern, Lieder hinzufügen, Zufall, Wiederholen, als M3U speichern und öffnen.
+- **Mini-Player:** Cover, Titel und die wichtigsten Tasten in einem kleinen Fenster, auch für das vorige und nächste Lied.
+- **Equalizer:** zehn Regler und fertige Klangbilder für Musik und Videos. Er ändert nur, was du hörst, die Dateien bleiben gleich.
+- **Doppelte Bilder finden:** Vitrea durchsucht einen Ordner und zeigt Kopien nebeneinander, die beste Fassung zuerst. Was du auswählst, kommt erst nach einer Rückfrage in den Papierkorb. Zu finden im Datei-Menü unter Extras.
+- **Schnelle Screenshots:** Strg + Alt + S hält den Bildschirm unter Windows sofort fest. In den Einstellungen einschaltbar, dann wartet ein kleiner Helfer neben der Uhr.
+- **Große Fotos öffnen schneller**, dazu viele Korrekturen beim Abspielen, bei PDF-Seiten, ZIP-Dateien und beim Speichern.
 
 ### Alles, was Vitrea kann
 
 - **Ansehen und abspielen:** Der Inhalt füllt das Fenster, die Bedienleisten schweben darüber und blenden sich aus. Fast alle gängigen Formate laufen ohne Zusatzprogramme, Videos über die Grafikkarte. Untertitel, Tempo, Einzelbilder und Bild-in-Bild sind dabei.
 - **Bilder bearbeiten:** zuschneiden, drehen, spiegeln, Größe und Farben ändern, Filter, Text und Zeichnungen.
 - **Videos und Musik bearbeiten:** kürzen, Teile herausschneiden, Tempo und Lautstärke ändern, Ton als Musikdatei speichern. Wo es geht, ohne Qualitätsverlust.
+- **Hintergrund entfernen:** Ein Klick stellt das Motiv frei. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (115 MB). Danach läuft alles ohne Internet. Kanten lassen sich mit dem Pinsel nachbessern.
+- **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
+- **Weiterschauen:** Videos starten dort, wo du aufgehört hast. In den Einstellungen einschaltbar.
+- **PDF-Seiten bearbeiten:** drehen, durch Ziehen sortieren, mehrere Dateien zusammenfügen und Seiten einzeln speichern. Die gezeigte Seite speicherst du mit Strg + E als eigene PDF.
+- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux nicht.
 - **Dein Original** wird erst ersetzt, wenn du es bestätigst.
 - **Alben aufräumen:** Künstler, Album, Jahr, Genre und Cover für viele Lieder auf einmal ändern. Der Ton bleibt unverändert.
 - **ZIP und MIDI:** in ZIP-Dateien hineinschauen und entpacken, MIDI-Dateien abspielen und aus Aufnahmen erstellen.
@@ -294,14 +331,14 @@ Welche Funktion es unter Linux und auf dem Mac gibt, steht oben in der Tabelle [
 
 ### Vitrea für Linux (Testversion)
 
-Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
+Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, Musik mit Wiedergabeliste, Mini-Player und Equalizer hören, doppelte Bilder finden, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
 
-- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/Vitrea-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
-- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/vitrea_1.2.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.2.0_amd64.deb`
+- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/Vitrea-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
+- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/vitrea_1.3.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.3.0_amd64.deb`
 
 Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, aber noch nicht auf einem echten Linux-PC. Unter Wayland läuft sie über XWayland. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
-**Updates:** Vitrea sucht einmal am Tag auf dieser Seite nach neuen Versionen, das lässt sich abschalten. Das AppImage ersetzt sich selbst, beim .deb-Paket meldet Vitrea die neue Version und installiert sie auf Knopfdruck mit deinem Passwort. Wer noch 1.1.0 hat, lädt 1.2 einmal selbst herunter.
+**Updates:** Vitrea sucht einmal am Tag auf dieser Seite nach neuen Versionen, das lässt sich abschalten. Das AppImage ersetzt sich selbst, beim .deb-Paket meldet Vitrea die neue Version und installiert sie auf Knopfdruck mit deinem Passwort. Wer noch 1.1.0 hat, lädt diese Version einmal selbst herunter.
 
 Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
@@ -311,19 +348,19 @@ Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
 **Läuft nur auf Macs mit Apple-Chip (M1 oder neuer)**, nicht auf älteren mit Intel-Prozessor. Braucht macOS 14 oder neuer, Liquid Glass gibt es ab macOS 26.
 
-1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.2.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
+1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.3.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
 2. Vitrea öffnen. macOS meldet, dass es die App nicht prüfen konnte. Auf **Fertig** klicken, nicht auf **In den Papierkorb legen**.
 3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Vitrea auf **Dennoch öffnen** klicken. Mit Passwort oder Touch ID bestätigen.
 
 Das ist nur einmal nötig. Vitrea ist kostenlos und nicht bei Apple angemeldet, weil das jedes Jahr Geld kostet. Der Knopf verschwindet nach etwa einer Stunde. Ist er weg, öffne Vitrea noch einmal.
 
-Auf dem Mac ist alles aus der Windows-Fassung dabei, nur die RTX-Funktionen nicht. Das ist anders:
+Auf dem Mac ist alles aus der Windows-Fassung dabei, nur die RTX-Funktionen und das sofortige Screenshot-Kürzel nicht. Das ist anders:
 
 - **Vorschau:** Datei im Finder markieren und **⌥ Leertaste** drücken. In den Einstellungen einschaltbar, dann liegt ein Vitrea-Symbol in der Menüleiste.
 - **Tasten:** meist ⌘ statt Strg, zum Beispiel ⌘ E zum Speichern einer PDF-Seite. Screenshots gehen mit ⌃⌥ S.
 - **Aussehen:** klares Glas, mattes Glas oder ruhige Leisten, wählbar in den Einstellungen.
 
-Wer 1.1.0 hat, bekommt das Update von selbst. Die Mac-Fassung wurde bisher nur automatisch geprüft, noch nicht von Hand auf einem Mac. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
+Wer eine ältere Version hat, bekommt das Update von selbst. Die Mac-Fassung wurde bisher nur automatisch geprüft, noch nicht von Hand auf einem Mac. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 ---
 
