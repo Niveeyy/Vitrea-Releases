@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
 
 ## New in version 1.2
 
-These functions are in the Windows version. [What works where](#what-works-where) shows the state on Linux and Mac.
+Most of these functions are also in the Linux version. [What works where](#what-works-where) shows the details.
 
 - **[Remove the background](#remove-the-background)** of a picture with an AI model that runs on your own PC.
 - **[Shrink videos](#shrink-videos-to-the-size-you-need)** to a size you choose, such as 10 MB.
@@ -185,21 +185,21 @@ New files have no password, and digital signatures are no longer valid in them. 
 
 ## What works where
 
-Windows is the main version and always gets new functions first. Linux and Mac are test versions and are still at version 1.1.
+Windows is the main version and always gets new functions first. Linux and Mac are test versions. The Mac version is still at 1.1.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
 | View, play and edit pictures, videos and music | ✓ | ✓ | ✓ |
 | Albums, MIDI, ZIP, convert many pictures | ✓ | ✓ | ✓ |
 | Read PDF files | ✓ | ✓ | ✓ |
-| Rotate, sort, merge and split PDF pages | ✓ | not yet | not yet |
-| Remove the background | ✓ | not yet | not yet |
-| Shrink videos | ✓ | not yet | not yet |
-| Resume videos | ✓ | not yet | not yet |
+| Rotate, sort, merge and split PDF pages | ✓ | ✓ | not yet |
+| Remove the background | ✓ | ✓ | not yet |
+| Shrink videos | ✓ | ✓ | not yet |
+| Resume videos | ✓ | ✓ | not yet |
 | Text recognition and screenshots | ✓ | – | ✓ |
 | Preview with the space bar | ✓ | – | – |
 | RTX functions | ✓ | – | – |
-| Looks for updates | ✓ | not yet | ✓ |
+| Looks for updates | ✓ | ✓ | ✓ |
 
 ## Install
 
@@ -209,22 +209,26 @@ Windows is the main version and always gets new functions first. Linux and Mac a
 
 Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings like any other app.
 
-**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online for two things: to look for updates on this page, which you can turn off, and to download the AI model for removing backgrounds (115 MB, once, from huggingface.co) after you agree. Your pictures and other files are never uploaded. The Linux version 1.1 never goes online.
+**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online for two things: to look for updates on this page, which you can turn off, and to download the AI model for removing backgrounds (115 MB, once, from huggingface.co) after you agree. Your pictures and other files are never uploaded.
 
 ## Vitrea for Linux (test version)
 
 <p align="center"><img src="images/linux.webp" alt="Vitrea on Linux in the GNOME look and in the KDE look" width="88%"></p>
 
-View and edit pictures, videos and music, tidy up albums, read PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
+View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
 
 | Download | For | How to start |
 |---|---|---|
-| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/Vitrea-1.1.0-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
-| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/vitrea_1.1.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.1.0_amd64.deb` |
+| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/Vitrea-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
+| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/vitrea_1.2.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.2.0_amd64.deb` |
 
 **This is a test version.** It has been checked automatically on Debian, Ubuntu and Fedora, but not yet on a real Linux PC. On Wayland it runs through XWayland. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
-**Not available on Linux:** automatic updates, screenshots, text recognition, the quick preview with the space bar, the RTX features and saving as HEIC. Capture data such as date, camera and place is only kept when you save as JPEG.
+**Updates:** Vitrea looks for new versions on this page once a day, and you can turn that off in the settings. The AppImage replaces itself, with the .deb package Vitrea tells you about the new version and installs it when you click the button and enter your password. If you have version 1.1.0, download 1.2 once by hand, because 1.1.0 can't look for updates yet.
+
+Removing a background needs about 3 GB of free memory.
+
+**Not available on Linux:** screenshots, text recognition, the quick preview with the space bar, the RTX features and saving as HEIC. Capture data such as date, camera and place is only kept when you save as JPEG.
 
 ## Vitrea for Mac (test version)
 
@@ -250,7 +254,7 @@ Everything from Windows version 1.1 is included, except the RTX functions and th
 
 **Vitrea zeigt Fotos, Videos und Musik unter Windows 11, jede Datei in ihrem eigenen Fenster.** Kostenlos, ohne Konto und ohne Werbung. Deine Dateien bleiben auf deinem PC.
 
-### Neu in Version 1.2 (Windows)
+### Neu in Version 1.2
 
 - **Hintergrund entfernen:** Ein Klick stellt das Motiv frei. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (115 MB). Danach läuft alles ohne Internet, und deine Bilder verlassen den PC nie. Kanten lassen sich mit dem Pinsel nachbessern.
 - **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
@@ -282,14 +286,18 @@ Welche Funktion es unter Linux und auf dem Mac gibt, steht oben in der Tabelle [
 
 ### Vitrea für Linux (Testversion)
 
-Bilder, Videos und Musik ansehen und bearbeiten, Alben aufräumen, PDF und ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
+Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
 
-- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/Vitrea-1.1.0-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
-- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.1.0/vitrea_1.1.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.1.0_amd64.deb`
+- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/Vitrea-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
+- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.2.0/vitrea_1.2.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.2.0_amd64.deb`
 
 Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, aber noch nicht auf einem echten Linux-PC. Unter Wayland läuft sie über XWayland. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
-**Unter Linux fehlen:** automatische Updates, Screenshots, Texterkennung, die Vorschau mit der Leertaste, die RTX-Funktionen und das Speichern als HEIC. Aufnahmedaten wie Datum, Kamera und Ort bleiben nur beim Speichern als JPEG erhalten.
+**Updates:** Vitrea sucht einmal am Tag auf dieser Seite nach neuen Versionen, das lässt sich abschalten. Das AppImage ersetzt sich selbst, beim .deb-Paket meldet Vitrea die neue Version und installiert sie auf Knopfdruck mit deinem Passwort. Wer noch 1.1.0 hat, lädt 1.2 einmal selbst herunter.
+
+Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
+
+**Unter Linux fehlen:** Screenshots, Texterkennung, die Vorschau mit der Leertaste, die RTX-Funktionen und das Speichern als HEIC. Aufnahmedaten wie Datum, Kamera und Ort bleiben nur beim Speichern als JPEG erhalten.
 
 ### Vitrea für den Mac (Testversion)
 
