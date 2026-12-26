@@ -28,13 +28,13 @@ https://github.com/user-attachments/assets/47b4a168-aa7f-4a25-8210-0386426834be
 
 ## New in version 1.2
 
-Most of these functions are also in the Linux version. [What works where](#what-works-where) shows the details.
+They are also in the test versions for Linux and Mac, with a few exceptions. [What works where](#what-works-where) shows the details.
 
 - **[Remove the background](#remove-the-background)** of a picture with an AI model that runs on your own PC.
 - **[Shrink videos](#shrink-videos-to-the-size-you-need)** to a size you choose, such as 10 MB.
 - **[Rotate, sort, merge and split PDF pages](#pdf-files)**, and save a single page with one click.
 - **[Resume videos](#resume-where-you-left-off)** where you left off.
-- **[Preview files with the space bar](#preview-with-the-space-bar)** in File Explorer, with an icon next to the clock.
+- **[Preview files with the space bar](#preview-with-the-space-bar)** in File Explorer, with an icon next to the clock (⌥ Space on the Mac, not on Linux).
 - **Arrow keys** now skip 5 seconds in videos and music and change the volume.
 
 ## Your file. Nothing in the way.
@@ -149,6 +149,8 @@ New files have no password, and digital signatures are no longer valid in them. 
 
 ## Keyboard shortcuts
 
+On the Mac, most shortcuts with Ctrl use ⌘ instead.
+
 | Key | What it does |
 |---|---|
 | ← → | Previous or next picture or PDF page, or skip 5 seconds in videos and music |
@@ -185,19 +187,19 @@ New files have no password, and digital signatures are no longer valid in them. 
 
 ## What works where
 
-Windows is the main version and always gets new functions first. Linux and Mac are test versions. The Mac version is still at 1.1.
+All three are at version 1.2. Windows is the main version, Linux and Mac are test versions.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
 | View, play and edit pictures, videos and music | ✓ | ✓ | ✓ |
 | Albums, MIDI, ZIP, convert many pictures | ✓ | ✓ | ✓ |
 | Read PDF files | ✓ | ✓ | ✓ |
-| Rotate, sort, merge and split PDF pages | ✓ | ✓ | not yet |
-| Remove the background | ✓ | ✓ | not yet |
-| Shrink videos | ✓ | ✓ | not yet |
-| Resume videos | ✓ | ✓ | not yet |
+| Rotate, sort, merge and split PDF pages | ✓ | ✓ | ✓ |
+| Remove the background | ✓ | ✓ | ✓ |
+| Shrink videos | ✓ | ✓ | ✓ |
+| Resume videos | ✓ | ✓ | ✓ |
 | Text recognition and screenshots | ✓ | – | ✓ |
-| Preview with the space bar | ✓ | – | – |
+| Preview a selected file | Space bar | – | ⌥ Space |
 | RTX functions | ✓ | – | – |
 | Looks for updates | ✓ | ✓ | ✓ |
 
@@ -238,13 +240,19 @@ With Apple's Liquid Glass on macOS 26. Needs macOS 14 or newer.
 
 <p align="center"><img src="images/mac.webp" alt="Vitrea on a Mac with controls made of clear glass" width="80%"></p>
 
-1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.1.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
+1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.2.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
 2. Open Vitrea. macOS says it could not verify the app. Click **Done**, not **Move to Trash**.
 3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Vitrea. Confirm with your password or Touch ID.
 
 You only do this once. Vitrea is free and not registered with Apple, because that costs money every year. The button disappears after about an hour. If it is gone, open Vitrea again.
 
-Everything from Windows version 1.1 is included, except the RTX functions and the space bar preview. The new functions of version 1.2 are not on the Mac yet. It has only been tested automatically so far. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
+Everything from the Windows version is included, except the RTX functions. A few things are different on the Mac:
+
+- **Preview:** select a file in the Finder and press **⌥ Space**. Switch it on in the settings. While it is on, a Vitrea icon sits in the menu bar.
+- **Shortcuts:** most use ⌘ instead of Ctrl, such as ⌘ E to save a PDF page. Screenshots are on ⌃⌥ S.
+- **Look:** choose clear glass, frosted glass or calm bars in the settings.
+
+If you have version 1.1.0, it updates itself. It has only been tested automatically so far, not by hand on a real Mac. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 <br>
 
@@ -260,7 +268,7 @@ Everything from Windows version 1.1 is included, except the RTX functions and th
 - **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
 - **PDF-Seiten bearbeiten:** drehen, durch Ziehen sortieren, mehrere Dateien zusammenfügen und Seiten einzeln speichern. Die gezeigte Seite speicherst du mit Strg + E als eigene PDF.
 - **Weiterschauen:** Videos starten dort, wo du aufgehört hast. In den Einstellungen einschaltbar. Die Stellen bleiben auf deinem PC.
-- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar, dann liegt ein Symbol neben der Uhr.
+- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar, dann liegt ein Symbol neben der Uhr. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux nicht.
 - **Pfeiltasten:** links und rechts springen bei Videos und Musik 5 Sekunden, hoch und runter ändern die Lautstärke. Mit Umschalt wechselst du die Datei.
 
 ### Alles, was Vitrea kann
@@ -303,11 +311,19 @@ Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
 **Läuft nur auf Macs mit Apple-Chip (M1 oder neuer)**, nicht auf älteren mit Intel-Prozessor. Braucht macOS 14 oder neuer, Liquid Glass gibt es ab macOS 26.
 
-1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.1.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
+1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.2.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
 2. Vitrea öffnen. macOS meldet, dass es die App nicht prüfen konnte. Auf **Fertig** klicken, nicht auf **In den Papierkorb legen**.
 3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Vitrea auf **Dennoch öffnen** klicken. Mit Passwort oder Touch ID bestätigen.
 
-Das ist nur einmal nötig. Vitrea ist kostenlos und nicht bei Apple angemeldet, weil das jedes Jahr Geld kostet. Der Knopf verschwindet nach etwa einer Stunde. Ist er weg, öffne Vitrea noch einmal. Die RTX-Funktionen und die Vorschau mit der Leertaste gibt es auf dem Mac nicht, die neuen Funktionen aus Version 1.2 noch nicht.
+Das ist nur einmal nötig. Vitrea ist kostenlos und nicht bei Apple angemeldet, weil das jedes Jahr Geld kostet. Der Knopf verschwindet nach etwa einer Stunde. Ist er weg, öffne Vitrea noch einmal.
+
+Auf dem Mac ist alles aus der Windows-Fassung dabei, nur die RTX-Funktionen nicht. Das ist anders:
+
+- **Vorschau:** Datei im Finder markieren und **⌥ Leertaste** drücken. In den Einstellungen einschaltbar, dann liegt ein Vitrea-Symbol in der Menüleiste.
+- **Tasten:** meist ⌘ statt Strg, zum Beispiel ⌘ E zum Speichern einer PDF-Seite. Screenshots gehen mit ⌃⌥ S.
+- **Aussehen:** klares Glas, mattes Glas oder ruhige Leisten, wählbar in den Einstellungen.
+
+Wer 1.1.0 hat, bekommt das Update von selbst. Die Mac-Fassung wurde bisher nur automatisch geprüft, noch nicht von Hand auf einem Mac. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 ---
 
