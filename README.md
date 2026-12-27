@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/0e72db55-dcf3-4606-9fe3-d63c1821ad6b
+https://github.com/user-attachments/assets/6d805c52-cc13-4ece-a794-9a915f820fd5
 
 <h3 align="center">The photo viewer, video player and music player Windows 11 deserves.</h3>
 
