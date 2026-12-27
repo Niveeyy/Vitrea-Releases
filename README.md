@@ -189,9 +189,9 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 | +, −, 0, 1 | Zoom in, zoom out, fit, original size |
 | R, H, V | Rotate, mirror sideways, mirror upside down |
 | E | Edit |
-| T | Recognize text |
+| T | Recognize text, or show the lyrics of a song |
 | P | Show or hide the playlist |
-| Ctrl + Alt + S | Take a screenshot, once switched on in the settings (⌃⌥ S on the Mac, not on Linux) |
+| Ctrl + Alt + S | Take a screenshot, once switched on in the settings (⌃⌥ S on the Mac, on Linux only with GNOME and Cinnamon) |
 | F, I | Full screen, picture in picture or mini player |
 | M, Ctrl + M | Mute this window, mute all others |
 | Ctrl + S, Ctrl + Shift + S | Save, save as |
@@ -216,7 +216,7 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 
 ## What works where
 
-All three are at version 1.3. Windows is the main version, Linux and Mac are test versions.
+All three are at version 1.4. Windows is the main version, Linux and Mac are test versions.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
@@ -229,11 +229,13 @@ All three are at version 1.3. Windows is the main version, Linux and Mac are tes
 | Remove the background | ✓ | ✓ | ✓ |
 | Shrink videos | ✓ | ✓ | ✓ |
 | Resume videos | ✓ | ✓ | ✓ |
-| Text recognition and screenshots | ✓ | – | ✓ |
+| Text recognition and screenshots | ✓ | ✓ | ✓ |
 | Instant screenshot shortcut | ✓ | – | – |
-| Preview a selected file | Space bar | – | ⌥ Space |
+| Preview a selected file | Space bar | Space bar² | ⌥ Space |
 | RTX functions | ✓ | – | – |
 | Looks for updates | ✓ | ✓ | ✓ |
+
+<sub>² In GNOME Files and Nemo.</sub>
 
 ## Install
 
@@ -243,18 +245,18 @@ All three are at version 1.3. Windows is the main version, Linux and Mac are tes
 
 Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings like any other app.
 
-**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online for two things: to look for updates on this page, which you can turn off, and to download the AI model for removing backgrounds (115 MB, once, from huggingface.co) after you agree. Your pictures and other files are never uploaded.
+**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online to look for updates on this page, which you can turn off, and to download two AI models once from huggingface.co, each only after you agree: one for removing backgrounds (115 MB) and one for creating lyrics (1.1 GB). Your pictures, songs and other files are never uploaded.
 
 ## Vitrea for Linux (test version)
 
 <p align="center"><img src="images/linux.webp" alt="Vitrea on Linux with the playlist and the search for duplicate pictures" width="88%"></p>
 
-View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, listen with a playlist, mini player and equalizer, find duplicate pictures, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
+View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, listen with a playlist, mini player, equalizer, find duplicate pictures, take screenshots, copy text out of pictures, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
 
 | Download | For | How to start |
 |---|---|---|
-| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/Vitrea-x86_64.AppImage)** (164 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
-| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/vitrea_1.3.0_amd64.deb)** (136 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.3.0_amd64.deb` |
+| **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/Vitrea-x86_64.AppImage)** (187 MB) | Most distributions, 64-bit PC | Allow the file to run as a program in its properties, then double-click it. Nothing gets installed. |
+| **[.deb package](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/vitrea_1.4.0_amd64.deb)** (154 MB) | Debian, Ubuntu and systems based on them | `sudo apt install ./vitrea_1.4.0_amd64.deb` |
 
 **This is a test version.** It has been checked automatically on Debian, Ubuntu and Fedora, but not yet on a real Linux PC. On Wayland it runs through XWayland. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
@@ -262,7 +264,11 @@ View and edit pictures, videos and music, remove backgrounds, shrink videos, res
 
 Removing a background needs about 3 GB of free memory.
 
-**Not available on Linux:** screenshots, text recognition, the quick preview with the space bar, the RTX features and saving as HEIC. Capture data such as date, camera and place is only kept when you save as JPEG.
+**A few things are different on Linux:**
+
+- **Preview with the space bar** works in GNOME Files and Nemo. Switch it on in the settings.
+- **Screenshots** are in the file menu. The shortcut Ctrl + Alt + S works on GNOME and Cinnamon. On Wayland your desktop shows its own selection.
+- **Not available:** the RTX features. Capture data such as date, camera and place is kept in every picture format except BMP.
 
 ## Vitrea for Mac (test version)
 
@@ -272,7 +278,7 @@ With Apple's Liquid Glass on macOS 26. Needs macOS 14 or newer.
 
 <p align="center"><img src="images/mac.webp" alt="Vitrea on a Mac with controls made of clear glass" width="80%"></p>
 
-1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.3.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
+1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
 2. Open Vitrea. macOS says it could not verify the app. Click **Done**, not **Move to Trash**.
 3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Vitrea. Confirm with your password or Touch ID.
 
@@ -312,7 +318,7 @@ If you have an older version, it updates itself. It has only been tested automat
 - **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
 - **Weiterschauen:** Videos starten dort, wo du aufgehört hast. In den Einstellungen einschaltbar.
 - **PDF-Seiten bearbeiten:** drehen, durch Ziehen sortieren, mehrere Dateien zusammenfügen und Seiten einzeln speichern. Die gezeigte Seite speicherst du mit Strg + E als eigene PDF.
-- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux nicht.
+- **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux in GNOME Dateien und Nemo.
 - **Dein Original** wird erst ersetzt, wenn du es bestätigst.
 - **Alben aufräumen:** Künstler, Album, Jahr, Genre und Cover für viele Lieder auf einmal ändern. Der Ton bleibt unverändert.
 - **ZIP und MIDI:** in ZIP-Dateien hineinschauen und entpacken, MIDI-Dateien abspielen und aus Aufnahmen erstellen.
@@ -327,14 +333,14 @@ Welche Funktion es unter Linux und auf dem Mac gibt, steht oben in der Tabelle [
 
 **[Vitrea-win-Setup.exe](https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe)** herunterladen und öffnen, Administratorrechte sind nicht nötig. Windows kann vor einem unbekannten Herausgeber warnen, weil der Installer noch nicht signiert ist. Wenn du ihn von dieser Seite hast, wähle **Weitere Informationen** und dann **Trotzdem ausführen**. Updates kommen automatisch und lassen sich in den Einstellungen abschalten.
 
-**Privatsphäre:** kein Konto, keine Werbung, kein Tracking. Ins Internet geht Vitrea nur für zwei Dinge: die Suche nach Updates, die du abschalten kannst, und das KI-Modell zum Entfernen des Hintergrunds (einmalig 115 MB von huggingface.co, erst nach deiner Zustimmung). Deine Bilder und anderen Dateien werden nie hochgeladen.
+**Privatsphäre:** kein Konto, keine Werbung, kein Tracking. Ins Internet geht Vitrea nur für die Suche nach Updates, die du abschalten kannst, und für zwei KI-Modelle, die es einmalig von huggingface.co lädt, jedes erst nach deiner Zustimmung: eines zum Entfernen des Hintergrunds (115 MB) und eines zum Erzeugen von Liedtexten (1,1 GB). Deine Bilder, Lieder und anderen Dateien werden nie hochgeladen.
 
 ### Vitrea für Linux (Testversion)
 
-Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, Musik mit Wiedergabeliste, Mini-Player und Equalizer hören, doppelte Bilder finden, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
+Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, Musik mit Wiedergabeliste, Mini-Player, Equalizer hören, doppelte Bilder finden, Screenshots aufnehmen, Text aus Bildern kopieren, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
 
-- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/Vitrea-x86_64.AppImage)** (164 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
-- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.3.0/vitrea_1.3.0_amd64.deb)** (136 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.3.0_amd64.deb`
+- **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/Vitrea-x86_64.AppImage)** (187 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
+- **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/vitrea_1.4.0_amd64.deb)** (154 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.4.0_amd64.deb`
 
 Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, aber noch nicht auf einem echten Linux-PC. Unter Wayland läuft sie über XWayland. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
@@ -342,13 +348,17 @@ Die Linux-Version wurde automatisch unter Debian, Ubuntu und Fedora geprüft, ab
 
 Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
-**Unter Linux fehlen:** Screenshots, Texterkennung, die Vorschau mit der Leertaste, die RTX-Funktionen und das Speichern als HEIC. Aufnahmedaten wie Datum, Kamera und Ort bleiben nur beim Speichern als JPEG erhalten.
+**Das ist unter Linux anders:**
+
+- **Die Vorschau mit der Leertaste** geht in GNOME Dateien und Nemo. In den Einstellungen einschaltbar.
+- **Screenshots** findest du im Datei-Menü. Das Kürzel Strg + Alt + S geht unter GNOME und Cinnamon. Unter Wayland zeigt dein Desktop seine eigene Auswahl.
+- **Es fehlen** die RTX-Funktionen. Aufnahmedaten wie Datum, Kamera und Ort bleiben in allen Bildformaten außer BMP erhalten.
 
 ### Vitrea für den Mac (Testversion)
 
 **Läuft nur auf Macs mit Apple-Chip (M1 oder neuer)**, nicht auf älteren mit Intel-Prozessor. Braucht macOS 14 oder neuer, Liquid Glass gibt es ab macOS 26.
 
-1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.3.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
+1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
 2. Vitrea öffnen. macOS meldet, dass es die App nicht prüfen konnte. Auf **Fertig** klicken, nicht auf **In den Papierkorb legen**.
 3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Vitrea auf **Dennoch öffnen** klicken. Mit Passwort oder Touch ID bestätigen.
 
@@ -364,4 +374,4 @@ Wer eine ältere Version hat, bekommt das Update von selbst. Die Mac-Fassung wur
 
 ---
 
-<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). To remove backgrounds, it downloads the <a href="https://github.com/ZhengPeng7/BiRefNet">BiRefNet</a> lite model (MIT) after you agree. The Mac version uses <a href="https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz">FFmpeg 9.1</a>, built for Vitrea under the LGPL 2.1, and ONNX Runtime. The Linux version also uses Avalonia, Skia, PDFium and ONNX Runtime. All licence texts come with the app, on Windows in the folder "Licenses", on Linux in "Lizenzen" and on the Mac under "Licences" in the settings. The pictures, video and songs shown here were generated for this page.</sub>
+<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). To remove backgrounds, it downloads the <a href="https://github.com/ZhengPeng7/BiRefNet">BiRefNet</a> lite model (MIT) after you agree. To create lyrics, it uses <a href="https://github.com/sandrohanea/whisper.net">Whisper.net</a> and <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> (MIT) and downloads the <a href="https://github.com/openai/whisper">Whisper</a> large-v3 model by OpenAI (MIT) after you agree. The Mac version uses <a href="https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz">FFmpeg 9.1</a>, built for Vitrea under the LGPL 2.1, and ONNX Runtime. The Linux version also uses Avalonia, Skia, PDFium, ONNX Runtime and the <a href="https://github.com/PaddlePaddle/PaddleOCR">PP-OCRv5</a> models (Apache 2.0). All licence texts come with the app, on Windows in the folder "Licenses", on Linux in "Lizenzen" and on the Mac under "Licences" in the settings. The pictures, video and songs shown here were generated for this page.</sub>
