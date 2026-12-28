@@ -278,7 +278,7 @@ With Apple's Liquid Glass on macOS 26. Needs macOS 14 or newer.
 
 <p align="center"><img src="images/mac.webp" alt="Vitrea on a Mac with controls made of clear glass" width="80%"></p>
 
-1. Download **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.0/Vitrea-mac.dmg)**, open it and drag Vitrea into **Applications**.
+1. Download **[Vitrea-mac.zip](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.1/Vitrea-mac.zip)**, unzip it (Safari does this by itself) and drag Vitrea into **Applications**.
 2. Open Vitrea. macOS says it could not verify the app. Click **Done**, not **Move to Trash**.
 3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Vitrea. Confirm with your password or Touch ID.
 
@@ -290,7 +290,7 @@ Everything from the Windows version is included, except the RTX functions and th
 - **Shortcuts:** most use ⌘ instead of Ctrl, such as ⌘ E to save a PDF page. Screenshots are on ⌃⌥ S.
 - **Look:** choose clear glass, frosted glass or calm bars in the settings.
 
-If you have an older version, it updates itself. It has only been tested automatically so far, not by hand on a real Mac. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
+Versions before 1.4.1 do not open on a Mac. Delete them and install this one. It has only been tested automatically so far, not by hand on a real Mac. If something doesn't work, please [open an issue](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 <br>
 
@@ -358,7 +358,7 @@ Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
 **Läuft nur auf Macs mit Apple-Chip (M1 oder neuer)**, nicht auf älteren mit Intel-Prozessor. Braucht macOS 14 oder neuer, Liquid Glass gibt es ab macOS 26.
 
-1. **[Vitrea-mac.dmg](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.0/Vitrea-mac.dmg)** herunterladen, öffnen und Vitrea in den Ordner **Programme** ziehen.
+1. **[Vitrea-mac.zip](https://github.com/Niveeyy/Vitrea-Releases/releases/download/mac-v1.4.1/Vitrea-mac.zip)** herunterladen, entpacken (Safari macht das selbst) und Vitrea in den Ordner **Programme** ziehen.
 2. Vitrea öffnen. macOS meldet, dass es die App nicht prüfen konnte. Auf **Fertig** klicken, nicht auf **In den Papierkorb legen**.
 3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Vitrea auf **Dennoch öffnen** klicken. Mit Passwort oder Touch ID bestätigen.
 
@@ -370,7 +370,7 @@ Auf dem Mac ist alles aus der Windows-Fassung dabei, nur die RTX-Funktionen und 
 - **Tasten:** meist ⌘ statt Strg, zum Beispiel ⌘ E zum Speichern einer PDF-Seite. Screenshots gehen mit ⌃⌥ S.
 - **Aussehen:** klares Glas, mattes Glas oder ruhige Leisten, wählbar in den Einstellungen.
 
-Wer eine ältere Version hat, bekommt das Update von selbst. Die Mac-Fassung wurde bisher nur automatisch geprüft, noch nicht von Hand auf einem Mac. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
+Versionen vor 1.4.1 öffnen sich auf dem Mac nicht. Lösche sie und installiere diese. Die Mac-Fassung wurde bisher nur automatisch geprüft, noch nicht von Hand auf einem Mac. Wenn etwas nicht klappt, [melde es bitte hier](https://github.com/Niveeyy/Vitrea-Releases/issues).
 
 ---
 
