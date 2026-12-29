@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/6d805c52-cc13-4ece-a794-9a915f820fd5
+<p align="center"><img src="images/banner.webp" alt="Vitrea 1.5. Split songs. Search videos. One app." width="100%"></p>
 
 <h3 align="center">The photo viewer, video player and music player Windows 11 deserves.</h3>
 
@@ -13,38 +13,55 @@ https://github.com/user-attachments/assets/6d805c52-cc13-4ece-a794-9a915f820fd5
 </p>
 
 <p align="center">
-  <a href="#deutsch">Deutsche Beschreibung</a> · <a href="https://github.com/Niveeyy/Vitrea-Releases/releases">All versions</a>
+  <a href="#new-in-version-15">New in 1.5</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a><br>
+  <a href="#install">Install</a> · <a href="#what-works-where">Windows, Linux, Mac: what works where</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="https://github.com/Niveeyy/Vitrea-Releases/releases">All versions</a> · <a href="#deutsch"><b>Deutsch</b></a>
 </p>
 
-<p align="center">
-  <img src="images/hero.webp" alt="Vitrea showing two pictures, a video and a song, each in its own window" width="100%">
-</p>
+<p align="center"><a href="https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4"><img src="images/trailer-15.webp" alt="Play the trailer for version 1.5, 72 seconds" width="100%"></a></p>
 
-<p align="center">
-  <a href="#new-in-version-13">New in 1.3</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#install">Install</a>
-</p>
+<p align="center"><a href="TRAILERS.md"><img src="images/trailers.webp" alt="Trailers for 1.0, 1.1, 1.2, 1.3, 1.4 and 1.5" width="100%"></a></p>
+
+<p align="center"><a href="TRAILERS.md"><b>Watch all trailers</b></a></p>
 
 <br>
 
-## New in version 1.3
+## New in version 1.5
 
-- **[Playlist](#playlist)** for your music, with shuffle, repeat and M3U files. Press **P** to open it.
-- **[Mini player](#mini-player)** that stays small while you do something else.
-- **[Equalizer](#equalizer)** for music and videos.
-- **[Find duplicate pictures](#find-duplicate-pictures)** in a folder and clear out the copies.
-- **[Instant screenshots](#screenshots)** on Windows: Ctrl + Alt + S captures the screen the moment you press it.
-- **Large photos open faster**, and many small things in playback, PDF pages, ZIP files and saving have been fixed.
+<table>
+  <tr>
+    <td width="50%"><img src="images/new-voice.webp" alt="Split your songs: vocals and music with a slider"></td>
+    <td width="50%"><img src="images/new-karaoke.webp" alt="Karaoke with lyrics, line by line"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="#split-a-song-into-vocals-and-music">Split your songs</a></b><br>Vocals and music, separated right on your PC. Save an acapella or an instrumental.</td>
+    <td valign="top"><b><a href="#split-a-song-into-vocals-and-music">Now sing it yourself</a></b><br>Karaoke turns the voice off and shows the lyrics.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/new-search.webp" alt="Searching the subtitles of a video for a word"></td>
+    <td width="50%"><img src="images/new-redact.webp" alt="Name and account blacked out"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="#subtitles-for-any-video">Subtitles and search</a></b><br>Vitrea listens and writes along. Type a word and jump to the moment.</td>
+    <td valign="top"><b><a href="#redact-and-look-closer">Redact it for good</a></b><br>What you black out is gone from the saved file, not just covered up.</td>
+  </tr>
+</table>
 
-The test versions for Linux and Mac have the playlist, the mini player, the equalizer and the search for duplicates too. [What works where](#what-works-where) shows the details.
+- **Delete while you browse:** **Del** moves the file to the Recycle Bin and shows the next one, **Ctrl + Z** brings it back.
+- **The original stays safe:** before Vitrea overwrites a file, the old version goes to the Recycle Bin.
+- **Image info**, a remembered volume, and your PC stays awake while you watch.
+
+**Version 1.5 is out for Windows.** Mac and Linux stay on 1.4 for now and get these features in January. [What works where](#what-works-where) shows the details.
 
 ## Your file. Nothing in the way.
 
 The content fills the window and the controls float above it. Stop moving the mouse and they fade away.
 Every file opens in its own independent window, so you can compare, play and listen side by side. Choose the light or dark design, or let Vitrea follow Windows.
 
-<p align="center"><img src="images/light.webp" alt="A picture of sand dunes in the light design" width="100%"></p>
+<p align="center"><img src="images/hero.webp" alt="Vitrea showing two pictures, a video and a song with lyrics, each in its own window" width="100%"></p>
 
 ## Pictures
+
+<p align="center"><img src="images/photos.webp" alt="Your photos" width="100%"></p>
 
 Open almost any format, from JPG and HEIC to PSD and camera RAW. Browse through the folder with the arrow keys and zoom with the mouse wheel.
 
@@ -58,7 +75,7 @@ The first time, Vitrea asks before it downloads the AI model (115 MB). After tha
 
 <table>
   <tr>
-    <td width="50%"><img src="images/edit.webp" alt="Adjusting the brightness and saturation of a picture"></td>
+    <td width="50%"><img src="images/edit.webp" alt="Choosing a filter for a picture"></td>
     <td width="50%"><img src="images/text.webp" alt="Text recognized in a picture of a poster"></td>
   </tr>
   <tr>
@@ -66,7 +83,7 @@ The first time, Vitrea asks before it downloads the AI model (115 MB). After tha
     <td valign="top"><b>Copy text out of pictures</b><br>Vitrea recognizes the text in pictures and PDF pages. Select a part or copy all of it.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/batch.webp" alt="Converting a list of pictures at once"></td>
+    <td width="50%"><img src="images/batch.webp" alt="A list of pictures that were converted at once"></td>
     <td width="50%"><img src="images/preview.webp" alt="Quick preview of a picture with the space bar"></td>
   </tr>
   <tr>
@@ -75,21 +92,37 @@ The first time, Vitrea asks before it downloads the AI model (115 MB). After tha
   </tr>
 </table>
 
+### Redact and look closer
+
+Under **Draw**, black out names, numbers or faces. The part underneath is really gone from the saved and copied picture, including the small preview stored inside the file. A redacted PDF page can only be saved as a picture.
+
+**Ctrl + I** shows the image info: date, camera, exposure, size and place. A map opens only when you click for it.
+
+### Delete while you browse
+
+Press **Del** and the file goes to the Recycle Bin while the next one appears. **Ctrl + Z** brings deleted files back one after another.
+
 ### Find duplicate pictures
 
 Vitrea searches a folder and shows the copies side by side, with the best version first. You decide what counts as a duplicate: only identical files, the same picture in another size or format, or similar shots as well.
 
-<p align="center"><img src="images/duplicates.webp" alt="Pairs of identical pictures side by side, each with the best version marked" width="100%"></p>
+<p align="center"><img src="images/duplicates.webp" alt="Groups of the same picture side by side, with the best version marked and the copies selected" width="100%"></p>
 
 **Select copies** marks everything except the best version, and it never picks pictures that are only similar. The search itself changes nothing. What you select goes to the Recycle Bin, and only after you confirm. You find it in the file menu under **Extras**.
+
+### Copy with a right-click
+
+Right-click a picture, a video or a PDF page and copy what you see, or copy the file itself. This also works while you are editing, so a fresh screenshot can go straight into a chat without saving it first. **Ctrl + C** does the same.
 
 ### Screenshots
 
 Capture an area, a window or the whole screen from the file menu, or with **Ctrl + Alt + S** once you switch that on in the settings. On Windows the screen is captured the moment you press the keys, so menus and quick moments don't get away. While the shortcut is on, a small helper waits next to the clock.
 
-Your original is only replaced after you confirm it, and only once the new file is finished and checked.
+Your original is only replaced after you confirm it, and only once the new file is finished and checked. The old version goes to the Recycle Bin first. On USB sticks and network drives, a copy goes to the Recycle Bin of your PC, and if that is not possible, Vitrea asks first. Changes to titles and covers of whole albums are not kept.
 
 ## Videos
+
+<p align="center"><img src="images/videos.webp" alt="Your videos" width="100%"></p>
 
 MP4, MKV, MOV, WebM, AVI and many more, decoded by your graphics card. Subtitles, playback speed, frame-by-frame stepping and picture in picture are built in.
 
@@ -97,11 +130,19 @@ MP4, MKV, MOV, WebM, AVI and many more, decoded by your graphics card. Subtitles
 
 On NVIDIA RTX cards, one button switches on RTX Video Super Resolution for a sharper picture and smooth in-between frames. The sharper picture also has to be on in the NVIDIA App.
 
+### Subtitles for any video
+
+Press **Ctrl + F** and Vitrea writes down what is said while you watch. Search the words, click a line to jump there, translate into English or save the subtitles as an SRT file next to the video. Search also works with subtitles a video already has.
+
+- The first time, Vitrea asks before it downloads the speech model (1.1 GB, the same one as for lyrics). After that it works offline, and your videos never leave your PC.
+- Expect some wrong words. So far it has mainly been tested with clear English speech.
+- Without a suitable graphics card it takes much longer.
+
 ### Shrink videos to the size you need
 
 Is a video too big to send? Choose 10, 25, 50, 100 or 500 MB, or type in your own size. Vitrea tells you before it starts what each video will look like, warns you if it would get blurry, and keeps the originals. You find it in the file menu under **Extras**.
 
-<p align="center"><img src="images/shrink.webp" alt="Three videos in the list for shrinking, each with the expected result" width="100%"></p>
+<p align="center"><img src="images/shrink.webp" alt="Three videos that were each shrunk to less than 10 MB" width="100%"></p>
 
 <table>
   <tr>
@@ -115,6 +156,8 @@ Is a video too big to send? Choose 10, 25, 50, 100 or 500 MB, or type in your ow
 </table>
 
 ## Music
+
+<p align="center"><img src="images/songs.webp" alt="Your music" width="100%"></p>
 
 The background takes on the colours of the cover, and the waveform shows you where you are. You can also trim songs, fade them in and out, change speed and volume, and edit the title and cover.
 
@@ -146,6 +189,28 @@ Press **P** and the songs from the folder line up next to the player. Drag them 
   </tr>
 </table>
 
+### Lyrics
+
+Press **T** and the lyrics take the place of the cover. The current line follows the song, and a click on a line jumps there. Vitrea reads LRC files next to the song and lyrics stored in the song.
+
+<p align="center"><img src="images/lyrics.webp" alt="Music player with the lyrics of the song in place of the cover" width="100%"></p>
+
+No lyrics yet? **Create lyrics** in the file menu under **Extras** listens to the song and writes down the words with their times. Correct what isn't right, then save the lyrics next to the song or inside it.
+
+Good to know before you create lyrics:
+
+- The first time, Vitrea asks before it downloads the speech model (1.1 GB). After that it works offline, and your songs never leave your PC.
+- Expect some wrong words, especially with live recordings.
+- Without a suitable graphics card it takes at least twice as long as the song, on slow computers much longer.
+- On the Mac it needs macOS 15 or newer.
+
+### Split a song into vocals and music
+
+The microphone button separates a song into vocals and music. A slider takes you from **Vocals only** over the original to **Music only**, you can save both as their own files, and **Karaoke** shows the lyrics to sing along.
+
+- The first time, Vitrea asks before it downloads the AI model (464 MB). After that it works offline, and your songs never leave your PC.
+- It is made for songs up to 15 minutes. With a suitable graphics card it takes about a minute, without one several times as long as the song.
+
 ### Tidy up whole albums
 
 Pick a folder, select the songs and change artist, album, year, genre and cover for all of them at once. The sound itself stays untouched.
@@ -161,7 +226,7 @@ Read PDF files, and save the page you are looking at as its own PDF with **Ctrl 
 - **Merge** several PDF files into one.
 - **Save separately:** one page, a selection as one PDF, or every page as its own file.
 
-<p align="center"><img src="images/pdf.webp" alt="Overview of the pages of a PDF file with one page selected" width="100%"></p>
+<p align="center"><img src="images/pdf.webp" alt="Overview of the pages of a PDF file, with one page moved to a new place" width="100%"></p>
 
 New files have no password, and digital signatures are no longer valid in them. Vitrea tells you when that matters.
 
@@ -190,6 +255,7 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 | R, H, V | Rotate, mirror sideways, mirror upside down |
 | E | Edit |
 | T | Recognize text, or show the lyrics of a song |
+| Ctrl + C | Copy the picture, video frame or PDF page, or the file for music |
 | P | Show or hide the playlist |
 | Ctrl + Alt + S | Take a screenshot, once switched on in the settings (⌃⌥ S on the Mac, on Linux only with GNOME and Cinnamon) |
 | F, I | Full screen, picture in picture or mini player |
@@ -197,6 +263,9 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 | Ctrl + S, Ctrl + Shift + S | Save, save as |
 | Ctrl + Z, Ctrl + Y | Undo, redo |
 | Ctrl + E | Save this PDF page as its own PDF |
+| Del | Move the file to the Recycle Bin (Windows) |
+| Ctrl + I | Image info (Windows) |
+| Ctrl + F | Subtitles and search in videos (Windows) |
 | Ctrl + O, Ctrl + N | Open a file in this window, in a new window |
 
 ## Everything at a glance
@@ -216,7 +285,7 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 
 ## What works where
 
-All three are at version 1.4. Windows is the main version, Linux and Mac are test versions.
+Windows is at version 1.5. Linux and Mac are at 1.4 and get the 1.5 features in January. Windows is the main version, Linux and Mac are test versions.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
@@ -224,6 +293,12 @@ All three are at version 1.4. Windows is the main version, Linux and Mac are tes
 | Albums, MIDI, ZIP, convert many pictures | ✓ | ✓ | ✓ |
 | Playlist, mini player and equalizer | ✓ | ✓ | ✓ |
 | Find duplicate pictures | ✓ | ✓ | ✓ |
+| Lyrics that follow the song | ✓ | ✓ | ✓ |
+| Create lyrics | ✓ | ✓² | macOS 15 or newer |
+| Split songs into vocals and music, karaoke | ✓ | January | January |
+| Subtitles and search for videos | ✓ | January | January |
+| Delete while browsing, keep the original, redact, image info | ✓ | January | January |
+| Right-click menu for copying | ✓ | ✓ | ✓ |
 | Read PDF files | ✓ | ✓ | ✓ |
 | Rotate, sort, merge and split PDF pages | ✓ | ✓ | ✓ |
 | Remove the background | ✓ | ✓ | ✓ |
@@ -231,11 +306,12 @@ All three are at version 1.4. Windows is the main version, Linux and Mac are tes
 | Resume videos | ✓ | ✓ | ✓ |
 | Text recognition and screenshots | ✓ | ✓ | ✓ |
 | Instant screenshot shortcut | ✓ | – | – |
-| Preview a selected file | Space bar | Space bar² | ⌥ Space |
+| Preview a selected file | Space bar | Space bar³ | ⌥ Space |
 | RTX functions | ✓ | – | – |
 | Looks for updates | ✓ | ✓ | ✓ |
 
-<sub>² In GNOME Files and Nemo.</sub>
+<sub>² Very slow without a graphics card that supports Vulkan.</sub><br>
+<sub>³ In GNOME Files and Nemo, not in Dolphin on KDE.</sub>
 
 ## Install
 
@@ -245,13 +321,17 @@ All three are at version 1.4. Windows is the main version, Linux and Mac are tes
 
 Requires Windows 11 (64-bit). You can uninstall Vitrea in the Windows settings like any other app.
 
-**Privacy:** Vitrea has no account, no ads and no tracking. It only goes online to look for updates on this page, which you can turn off, and to download two AI models once from huggingface.co, each only after you agree: one for removing backgrounds (115 MB) and one for creating lyrics (1.1 GB). Your pictures, songs and other files are never uploaded.
+## Privacy
+
+<p align="center"><img src="images/privacy.webp" alt="Your files stay yours" width="100%"></p>
+
+Vitrea has no account, no ads and no tracking. It only goes online to look for updates on this page, which you can turn off, and to download AI models once from huggingface.co, each only after you agree: for removing backgrounds (115 MB), for lyrics and subtitles (1.1 GB) and for splitting songs (464 MB). Your pictures, songs and other files are never uploaded.
 
 ## Vitrea for Linux (test version)
 
 <p align="center"><img src="images/linux.webp" alt="Vitrea on Linux with the playlist and the search for duplicate pictures" width="88%"></p>
 
-View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, listen with a playlist, mini player, equalizer, find duplicate pictures, take screenshots, copy text out of pictures, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
+View and edit pictures, videos and music, remove backgrounds, shrink videos, resume them where you left off, tidy up albums, listen with a playlist, mini player, equalizer and lyrics, find duplicate pictures, take screenshots, copy text out of pictures, read and rearrange PDF files, look into ZIP files, convert many pictures at once and create MIDI files. Choose the GNOME, KDE or Vitrea look in the settings, on any desktop.
 
 | Download | For | How to start |
 |---|---|---|
@@ -266,8 +346,10 @@ Removing a background needs about 3 GB of free memory.
 
 **A few things are different on Linux:**
 
-- **Preview with the space bar** works in GNOME Files and Nemo. Switch it on in the settings.
-- **Screenshots** are in the file menu. The shortcut Ctrl + Alt + S works on GNOME and Cinnamon. On Wayland your desktop shows its own selection.
+- **Preview with the space bar** works in GNOME Files and Nemo, but not in Dolphin on KDE. Switch it on in the settings.
+- **Screenshots** are in the file menu. The shortcut Ctrl + Alt + S works on GNOME and Cinnamon, but not on KDE. On Wayland your desktop shows its own selection.
+- **Copying:** keep Vitrea open until you have pasted, some desktops forget the copy when it closes.
+- **Create lyrics** uses the graphics card through Vulkan. Without one it is very slow.
 - **Not available:** the RTX features. Capture data such as date, camera and place is kept in every picture format except BMP.
 
 ## Vitrea for Mac (test version)
@@ -287,6 +369,7 @@ You only do this once. Vitrea is free and not registered with Apple, because tha
 Everything from the Windows version is included, except the RTX functions and the instant screenshot shortcut. A few things are different on the Mac:
 
 - **Preview:** select a file in the Finder and press **⌥ Space**. Switch it on in the settings. While it is on, a Vitrea icon sits in the menu bar.
+- **Create lyrics** needs macOS 15 or newer. Showing lyrics works on macOS 14 too.
 - **Shortcuts:** most use ⌘ instead of Ctrl, such as ⌘ E to save a PDF page. Screenshots are on ⌃⌥ S.
 - **Look:** choose clear glass, frosted glass or calm bars in the settings.
 
@@ -300,14 +383,18 @@ Versions before 1.4.1 do not open on a Mac. Delete them and install this one. It
 
 **Vitrea zeigt Fotos, Videos und Musik unter Windows 11, jede Datei in ihrem eigenen Fenster.** Kostenlos, ohne Konto und ohne Werbung. Deine Dateien bleiben auf deinem PC.
 
-### Neu in Version 1.3
+[Alle Trailer ansehen](TRAILERS.md#deutsch), vom ersten bis zum neuesten.
 
-- **Wiedergabeliste:** Mit P öffnest du die Liste, und die Lieder des Ordners stehen schon drin. Reihenfolge ändern, Lieder hinzufügen, Zufall, Wiederholen, als M3U speichern und öffnen.
-- **Mini-Player:** Cover, Titel und die wichtigsten Tasten in einem kleinen Fenster, auch für das vorige und nächste Lied.
-- **Equalizer:** zehn Regler und fertige Klangbilder für Musik und Videos. Er ändert nur, was du hörst, die Dateien bleiben gleich.
-- **Doppelte Bilder finden:** Vitrea durchsucht einen Ordner und zeigt Kopien nebeneinander, die beste Fassung zuerst. Was du auswählst, kommt erst nach einer Rückfrage in den Papierkorb. Zu finden im Datei-Menü unter Extras.
-- **Schnelle Screenshots:** Strg + Alt + S hält den Bildschirm unter Windows sofort fest. In den Einstellungen einschaltbar, dann wartet ein kleiner Helfer neben der Uhr.
-- **Große Fotos öffnen schneller**, dazu viele Korrekturen beim Abspielen, bei PDF-Seiten, ZIP-Dateien und beim Speichern.
+### Neu in Version 1.5
+
+- **Lieder trennen:** Das Mikrofon trennt Stimme und Musik, direkt auf deinem PC. Ein Regler geht von „Nur Stimme“ bis „Nur Musik“, beides lässt sich einzeln speichern, und Karaoke zeigt den Liedtext dazu. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (464 MB).
+- **Untertitel für jedes Video:** Mit Strg + F hört Vitrea zu und schreibt mit. Du kannst das Gesagte durchsuchen, ins Englische übersetzen und als SRT speichern. Rechne mit einzelnen falschen Wörtern.
+- **Löschen beim Durchsehen:** Entf legt die Datei in den Papierkorb, Strg + Z holt sie zurück.
+- **Das Original bleibt sicher:** Vor dem Überschreiben kommt die bisherige Fassung in den Papierkorb.
+- **Schwärzen:** Was darunter liegt, ist in der gespeicherten Datei wirklich weg.
+- Bildinfos (Strg + I), gemerkte Lautstärke, und der PC bleibt beim Abspielen wach.
+
+Version 1.5 gibt es für Windows. Mac und Linux bleiben vorerst bei 1.4 und bekommen die Neuheiten im Januar.
 
 ### Alles, was Vitrea kann
 
@@ -321,6 +408,8 @@ Versions before 1.4.1 do not open on a Mac. Delete them and install this one. It
 - **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux in GNOME Dateien und Nemo.
 - **Dein Original** wird erst ersetzt, wenn du es bestätigst.
 - **Alben aufräumen:** Künstler, Album, Jahr, Genre und Cover für viele Lieder auf einmal ändern. Der Ton bleibt unverändert.
+- **Musik hören:** Wiedergabeliste mit Zufall, Wiederholen und M3U-Dateien (P), Mini-Player (I) und Equalizer mit zehn Reglern.
+- **Doppelte Bilder finden:** Vitrea zeigt Kopien nebeneinander, die beste Fassung zuerst. Was du auswählst, kommt erst nach einer Rückfrage in den Papierkorb.
 - **ZIP und MIDI:** in ZIP-Dateien hineinschauen und entpacken, MIDI-Dateien abspielen und aus Aufnahmen erstellen.
 - **Screenshots und Texterkennung:** Bereich, Fenster oder Bildschirm aufnehmen und Text aus Bildern und PDF-Seiten kopieren.
 - **Viele Bilder auf einmal** umwandeln oder verkleinern.
@@ -333,11 +422,11 @@ Welche Funktion es unter Linux und auf dem Mac gibt, steht oben in der Tabelle [
 
 **[Vitrea-win-Setup.exe](https://github.com/Niveeyy/Vitrea-Releases/releases/latest/download/Vitrea-win-Setup.exe)** herunterladen und öffnen, Administratorrechte sind nicht nötig. Windows kann vor einem unbekannten Herausgeber warnen, weil der Installer noch nicht signiert ist. Wenn du ihn von dieser Seite hast, wähle **Weitere Informationen** und dann **Trotzdem ausführen**. Updates kommen automatisch und lassen sich in den Einstellungen abschalten.
 
-**Privatsphäre:** kein Konto, keine Werbung, kein Tracking. Ins Internet geht Vitrea nur für die Suche nach Updates, die du abschalten kannst, und für zwei KI-Modelle, die es einmalig von huggingface.co lädt, jedes erst nach deiner Zustimmung: eines zum Entfernen des Hintergrunds (115 MB) und eines zum Erzeugen von Liedtexten (1,1 GB). Deine Bilder, Lieder und anderen Dateien werden nie hochgeladen.
+**Privatsphäre:** kein Konto, keine Werbung, kein Tracking. Ins Internet geht Vitrea nur für die Suche nach Updates, die du abschalten kannst, und für KI-Modelle, die es einmalig von huggingface.co lädt, jedes erst nach deiner Zustimmung: zum Entfernen des Hintergrunds (115 MB), für Liedtexte und Untertitel (1,1 GB) und zum Trennen von Liedern (464 MB). Deine Bilder, Lieder und anderen Dateien werden nie hochgeladen.
 
 ### Vitrea für Linux (Testversion)
 
-Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, Musik mit Wiedergabeliste, Mini-Player, Equalizer hören, doppelte Bilder finden, Screenshots aufnehmen, Text aus Bildern kopieren, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
+Bilder, Videos und Musik ansehen und bearbeiten, Hintergründe entfernen, Videos verkleinern und weiterschauen, Alben aufräumen, Musik mit Wiedergabeliste, Mini-Player, Equalizer und Liedtexten hören, doppelte Bilder finden, Screenshots aufnehmen, Text aus Bildern kopieren, PDF-Seiten bearbeiten, ZIP öffnen, viele Bilder umwandeln und MIDI-Dateien erstellen. Das Aussehen (GNOME, KDE oder Vitrea) lässt sich auf jedem System in den Einstellungen wechseln.
 
 - **[AppImage](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/Vitrea-x86_64.AppImage)** (187 MB) für die meisten Linux-Systeme (64 Bit): in den Eigenschaften der Datei das Ausführen als Programm erlauben und doppelklicken. Es wird nichts installiert.
 - **[.deb-Paket](https://github.com/Niveeyy/Vitrea-Releases/releases/download/linux-v1.4.0/vitrea_1.4.0_amd64.deb)** (154 MB) für Debian, Ubuntu und verwandte Systeme: `sudo apt install ./vitrea_1.4.0_amd64.deb`
@@ -350,8 +439,10 @@ Zum Entfernen eines Hintergrunds braucht Vitrea etwa 3 GB freien Speicher.
 
 **Das ist unter Linux anders:**
 
-- **Die Vorschau mit der Leertaste** geht in GNOME Dateien und Nemo. In den Einstellungen einschaltbar.
-- **Screenshots** findest du im Datei-Menü. Das Kürzel Strg + Alt + S geht unter GNOME und Cinnamon. Unter Wayland zeigt dein Desktop seine eigene Auswahl.
+- **Die Vorschau mit der Leertaste** geht in GNOME Dateien und Nemo, aber nicht in Dolphin unter KDE. In den Einstellungen einschaltbar.
+- **Screenshots** findest du im Datei-Menü. Das Kürzel Strg + Alt + S geht unter GNOME und Cinnamon, aber nicht unter KDE. Unter Wayland zeigt dein Desktop seine eigene Auswahl.
+- **Kopieren:** Lass Vitrea offen, bis du eingefügt hast. Manche Desktops vergessen das Kopierte beim Schließen.
+- **Liedtext erzeugen** nutzt die Grafikkarte über Vulkan. Ohne sie dauert es sehr lange.
 - **Es fehlen** die RTX-Funktionen. Aufnahmedaten wie Datum, Kamera und Ort bleiben in allen Bildformaten außer BMP erhalten.
 
 ### Vitrea für den Mac (Testversion)
@@ -367,6 +458,7 @@ Das ist nur einmal nötig. Vitrea ist kostenlos und nicht bei Apple angemeldet, 
 Auf dem Mac ist alles aus der Windows-Fassung dabei, nur die RTX-Funktionen und das sofortige Screenshot-Kürzel nicht. Das ist anders:
 
 - **Vorschau:** Datei im Finder markieren und **⌥ Leertaste** drücken. In den Einstellungen einschaltbar, dann liegt ein Vitrea-Symbol in der Menüleiste.
+- **Liedtext erzeugen** braucht macOS 15 oder neuer. Mitlaufende Texte gehen auch unter macOS 14.
 - **Tasten:** meist ⌘ statt Strg, zum Beispiel ⌘ E zum Speichern einer PDF-Seite. Screenshots gehen mit ⌃⌥ S.
 - **Aussehen:** klares Glas, mattes Glas oder ruhige Leisten, wählbar in den Einstellungen.
 
@@ -374,4 +466,4 @@ Versionen vor 1.4.1 öffnen sich auf dem Mac nicht. Lösche sie und installiere 
 
 ---
 
-<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). To remove backgrounds, it downloads the <a href="https://github.com/ZhengPeng7/BiRefNet">BiRefNet</a> lite model (MIT) after you agree. To create lyrics, it uses <a href="https://github.com/sandrohanea/whisper.net">Whisper.net</a> and <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> (MIT) and downloads the <a href="https://github.com/openai/whisper">Whisper</a> large-v3 model by OpenAI (MIT) after you agree. The Mac version uses <a href="https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz">FFmpeg 9.1</a>, built for Vitrea under the LGPL 2.1, and ONNX Runtime. The Linux version also uses Avalonia, Skia, PDFium, ONNX Runtime and the <a href="https://github.com/PaddlePaddle/PaddleOCR">PP-OCRv5</a> models (Apache 2.0). All licence texts come with the app, on Windows in the folder "Licenses", on Linux in "Lizenzen" and on the Mac under "Licences" in the settings. The pictures, video and songs shown here were generated for this page.</sub>
+<sub>Vitrea uses unmodified <a href="https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b">FFmpeg</a> libraries (<a href="https://github.com/BtbN/FFmpeg-Builds">build by BtbN</a>) under the LGPLv3 and <a href="https://github.com/mono/taglib-sharp">TagLib#</a> under the LGPL 2.1, <a href="https://github.com/sinshu/meltysynth">MeltySynth</a> (MIT), the GeneralUser GS sound font by S. Christian Collins and the <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> model by Spotify (Apache 2.0). To remove backgrounds, it downloads the <a href="https://github.com/ZhengPeng7/BiRefNet">BiRefNet</a> lite model (MIT) after you agree. To create lyrics, it uses <a href="https://github.com/sandrohanea/whisper.net">Whisper.net</a> and <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> (MIT) and downloads the <a href="https://github.com/openai/whisper">Whisper</a> large-v3 model by OpenAI (MIT) after you agree. To split songs, it downloads the <a href="https://github.com/KimberleyJensen/Mel-Band-Roformer-Vocal-Model">Mel-Band RoFormer</a> model by Kimberley Jensen (MIT) after you agree. The Mac version uses <a href="https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz">FFmpeg 9.1</a>, built for Vitrea under the LGPL 2.1, and ONNX Runtime. The Linux version also uses Avalonia, Skia, PDFium, ONNX Runtime and the <a href="https://github.com/PaddlePaddle/PaddleOCR">PP-OCRv5</a> models (Apache 2.0). All licence texts come with the app, on Windows in the folder "Licenses", on Linux in "Lizenzen" and on the Mac under "Licences" in the settings. The pictures, video and songs shown here were generated for this page.</sub>
