@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.webp" alt="Vitrea 1.5. Split songs. Search videos. One app." width="100%"></p>
+<p align="center"><img src="images/banner.webp" alt="Vitrea 1.6. Layers. Beats. More formats. One app." width="100%"></p>
 
 <h3 align="center">The photo viewer, video player and music player Windows 11 deserves.</h3>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#new-in-version-15">New in 1.5</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a><br>
+  <a href="#new-in-version-16">New in 1.6</a> · <a href="#pictures">Pictures</a> · <a href="#videos">Videos</a> · <a href="#music">Music</a> · <a href="#pdf-files">PDF files</a> · <a href="#more-tools">More tools</a><br>
   <a href="#install">Install</a> · <a href="#what-works-where">Windows, Linux, Mac: what works where</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="https://github.com/Niveeyy/Vitrea-Releases/releases">All versions</a> · <a href="#deutsch"><b>Deutsch</b></a>
 </p>
 
@@ -25,32 +25,16 @@
 
 <br>
 
-## New in version 1.5
+## New in version 1.6
 
-<table>
-  <tr>
-    <td width="50%"><img src="images/new-voice.webp" alt="Split your songs: vocals and music with a slider"></td>
-    <td width="50%"><img src="images/new-karaoke.webp" alt="Karaoke with lyrics, line by line"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="#split-a-song-into-vocals-and-music">Split your songs</a></b><br>Vocals and music, separated right on your PC. Save an acapella or an instrumental.</td>
-    <td valign="top"><b><a href="#split-a-song-into-vocals-and-music">Now sing it yourself</a></b><br>Karaoke turns the voice off and shows the lyrics.</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/new-search.webp" alt="Searching the subtitles of a video for a word"></td>
-    <td width="50%"><img src="images/new-redact.webp" alt="Name and account blacked out"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="#subtitles-for-any-video">Subtitles and search</a></b><br>Vitrea listens and writes along. Type a word and jump to the moment.</td>
-    <td valign="top"><b><a href="#redact-and-look-closer">Redact it for good</a></b><br>What you black out is gone from the saved file, not just covered up.</td>
-  </tr>
-</table>
+- **[Layers](#layers):** Put several pictures on top of each other, move and resize them, and keep every layer in a Vitrea project or a Photoshop file.
+- **[Make music](#make-music):** A small drum machine with a timeline. Use the built-in sounds or your own.
+- **[Convert music and videos](#convert-music-and-videos):** Turn whole lists or folders into another format, such as MP4 to MOV or WebM, or WAV to MP3. The originals stay unchanged.
+- **Opens almost anything:** About 190 more file types, and files with a wrong or missing extension are recognized by their content.
+- **[Create ZIP files](#more-tools)** from files and folders.
+- **[Save to Vaultify](#save-to-vaultify):** Edited songs go straight into the music folder of the Vaultify player.
 
-- **Delete while you browse:** **Del** moves the file to the Recycle Bin and shows the next one, **Ctrl + Z** brings it back.
-- **The original stays safe:** before Vitrea overwrites a file, the old version goes to the Recycle Bin.
-- **Image info**, a remembered volume, and your PC stays awake while you watch.
-
-**Version 1.5 is out for Windows.** Mac and Linux stay on 1.4 for now and get these features in January. [What works where](#what-works-where) shows the details.
+**Version 1.6 is out for Windows.** Mac and Linux stay on 1.4 for now and get the new features later. [What works where](#what-works-where) shows the details.
 
 ## Your file. Nothing in the way.
 
@@ -63,7 +47,7 @@ Every file opens in its own independent window, so you can compare, play and lis
 
 <p align="center"><img src="images/photos.webp" alt="Your photos" width="100%"></p>
 
-Open almost any format, from JPG and HEIC to PSD and camera RAW. Browse through the folder with the arrow keys and zoom with the mouse wheel.
+Open almost any format, from JPG and HEIC to PSD, SVG and camera RAW. Browse through the folder with the arrow keys and zoom with the mouse wheel.
 
 ### Remove the background
 
@@ -91,6 +75,15 @@ The first time, Vitrea asks before it downloads the AI model (115 MB). After tha
     <td valign="top"><b><a name="preview-with-the-space-bar"></a>Preview with the space bar</b><br>Select a file in File Explorer or on the desktop and press the space bar. Switch it on in the settings. While it is on, a Vitrea icon sits next to the clock.</td>
   </tr>
 </table>
+
+### Layers
+
+Add pictures as layers, drag them into place, resize them at the corners, change their order or hide them. You can also remove the background of each layer.
+
+- **Vitrea project (.vtr)** keeps every layer and every edit, so you can carry on later. It also contains the picture without your redactions, so share a finished picture instead. Vitrea reminds you when you save.
+- **Photoshop file (.psd)** keeps the layers as finished pixels. Text, drawings and filters can't be changed there anymore.
+- **Opening Photoshop files:** Vitrea opens the layers of RGB files with 8 bits per color. It can't rebuild some effects, blend modes and adjustment layers. You then see the finished picture, and the layers are there but hidden.
+- Text, drawings and redactions always stay on top. Brightness and filters only change the bottom picture.
 
 ### Redact and look closer
 
@@ -155,6 +148,14 @@ Is a video too big to send? Choose 10, 25, 50, 100 or 500 MB, or type in your ow
   </tr>
 </table>
 
+### Convert music and videos
+
+Under **Extras**, choose **Convert music and videos …** and add single files or whole folders. The originals stay unchanged.
+
+- **Videos** become MP4, MOV, AVI, WebM, MKV, WMV or MPG, or just the sound. Subtitles stored inside the video are lost in AVI, WebM, WMV and MPG.
+- **Music** becomes MP3, WAV, FLAC, M4A, OGG, Opus, AIFF or WMA. Title and cover come along, except for the cover in WAV and WMA.
+- Copy-protected files can't be converted.
+
 ## Music
 
 <p align="center"><img src="images/songs.webp" alt="Your music" width="100%"></p>
@@ -211,6 +212,16 @@ The microphone button separates a song into vocals and music. A slider takes you
 - The first time, Vitrea asks before it downloads the AI model (464 MB). After that it works offline, and your songs never leave your PC.
 - It is made for songs up to 15 minutes. With a suitable graphics card it takes about a minute, without one several times as long as the song.
 
+### Make music
+
+Under **Extras**, choose **Make music …**. Build a beat from four patterns with 16 steps each, up to 16 tracks, tempo and swing. Then place the patterns on a timeline of 64 bars and drop sounds in between. Add your own sounds with a button or by dragging them in.
+
+Save the result as WAV or MP3, or as a beat file to carry on later.
+
+### Save to Vaultify
+
+If you use [Vaultify](https://github.com/Niveeyy/Vaultify), one click puts a song with its new title and cover into its music folder. The original stays as it is. Without Vaultify you won't see this button. The portable version of Vaultify isn't found yet.
+
 ### Tidy up whole albums
 
 Pick a folder, select the songs and change artist, album, year, genre and cover for all of them at once. The sound itself stays untouched.
@@ -238,6 +249,10 @@ New files have no password, and digital signatures are no longer valid in them. 
     <td width="50%" valign="middle"><b>Look into ZIP files</b><br>Open single files without unpacking everything, or extract all or just a selection. Vitrea protects you from ZIP bombs and dangerous paths.</td>
   </tr>
 </table>
+
+**Create ZIP files:** choose **Create ZIP file …** under **Extras** and pick files or folders.
+
+**What doesn't open:** copy-protected files, GIMP (XCF), large Photoshop files (PSB), EPS, CorelDRAW and RED camera files (R3D).
 
 ## Keyboard shortcuts
 
@@ -272,11 +287,11 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 
 | | |
 |---|---|
-| **Pictures** | JPG, PNG, GIF, WebP, HEIC¹, AVIF, JPEG XL, SVG, PSD, TIFF, EXR, camera RAW¹ and more |
+| **Pictures** | JPG, PNG, GIF, WebP, HEIC¹, AVIF, JPEG XL, SVG, PSD, KRA, TIFF, EXR, camera RAW¹ and many more |
 | **Videos** | MP4, MKV, MOV, WebM, AVI, WMV, FLV, MPG, TS and more, with HDR conversion |
 | **Music** | MP3, FLAC, M4A, OGG, Opus, WAV, WMA, AIFF, WavPack, MIDI and more |
 | **Documents** | PDF, ZIP |
-| **Saves as** | JPG, PNG, WebP, HEIC, AVIF, JPEG XL, TIFF, BMP · MP4, MKV, MOV, WebM · MP3, M4A, FLAC, WAV, OGG, Opus · PDF, MIDI |
+| **Saves as** | JPG, PNG, WebP, HEIC, AVIF, JPEG XL, TIFF, BMP · MP4, MKV, MOV, WebM, AVI, WMV, MPG · MP3, M4A, FLAC, WAV, OGG, Opus, AIFF, WMA · PDF, PSD, MIDI, ZIP |
 | **Look** | Light, dark or like Windows |
 | **Languages** | English and German |
 | **Updates** | Automatic, installed once all windows are closed. Can be switched off. |
@@ -285,7 +300,7 @@ On the Mac, most shortcuts with Ctrl use ⌘ instead.
 
 ## What works where
 
-Windows is at version 1.5. Linux and Mac are at 1.4 and get the 1.5 features in January. Windows is the main version, Linux and Mac are test versions.
+Windows is at version 1.6. Linux and Mac are at 1.4 and get the newer features later. Windows is the main version, Linux and Mac are test versions.
 
 | | Windows 11 | Linux | Mac (M1 or newer) |
 |---|:---:|:---:|:---:|
@@ -295,9 +310,12 @@ Windows is at version 1.5. Linux and Mac are at 1.4 and get the 1.5 features in 
 | Find duplicate pictures | ✓ | ✓ | ✓ |
 | Lyrics that follow the song | ✓ | ✓ | ✓ |
 | Create lyrics | ✓ | ✓² | macOS 15 or newer |
-| Split songs into vocals and music, karaoke | ✓ | January | January |
-| Subtitles and search for videos | ✓ | January | January |
-| Delete while browsing, keep the original, redact, image info | ✓ | January | January |
+| Split songs into vocals and music, karaoke | ✓ | later | later |
+| Subtitles and search for videos | ✓ | later | later |
+| Delete while browsing, keep the original, redact, image info | ✓ | later | later |
+| Layers, Vitrea projects, Photoshop files with layers | ✓ | later | later |
+| Convert music and videos, make music, create ZIP files, save to Vaultify | ✓ | later | later |
+| About 190 more file types | ✓ | later | later |
 | Right-click menu for copying | ✓ | ✓ | ✓ |
 | Read PDF files | ✓ | ✓ | ✓ |
 | Rotate, sort, merge and split PDF pages | ✓ | ✓ | ✓ |
@@ -385,28 +403,33 @@ Versions before 1.4.1 do not open on a Mac. Delete them and install this one. It
 
 [Alle Trailer ansehen](TRAILERS.md#deutsch), vom ersten bis zum neuesten.
 
-### Neu in Version 1.5
+### Neu in Version 1.6
 
-- **Lieder trennen:** Das Mikrofon trennt Stimme und Musik, direkt auf deinem PC. Ein Regler geht von „Nur Stimme“ bis „Nur Musik“, beides lässt sich einzeln speichern, und Karaoke zeigt den Liedtext dazu. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (464 MB).
-- **Untertitel für jedes Video:** Mit Strg + F hört Vitrea zu und schreibt mit. Du kannst das Gesagte durchsuchen, ins Englische übersetzen und als SRT speichern. Rechne mit einzelnen falschen Wörtern.
-- **Löschen beim Durchsehen:** Entf legt die Datei in den Papierkorb, Strg + Z holt sie zurück.
-- **Das Original bleibt sicher:** Vor dem Überschreiben kommt die bisherige Fassung in den Papierkorb.
-- **Schwärzen:** Was darunter liegt, ist in der gespeicherten Datei wirklich weg.
-- Bildinfos (Strg + I), gemerkte Lautstärke, und der PC bleibt beim Abspielen wach.
+- **Ebenen:** Lege mehrere Bilder übereinander, verschiebe sie und ändere ihre Größe. Als Vitrea-Projekt (.vtr) bleibt alles bearbeitbar, als Photoshop-Datei (.psd) bleiben die Ebenen als fertige Pixel einzeln. Das Projekt enthält auch das Bild ohne Schwärzungen, gib also lieber ein fertiges Bild weiter.
+- **Photoshop-Dateien öffnen:** mit einzelnen Ebenen, wenn sie RGB mit 8 Bit je Farbe nutzen. Manche Effekte, Mischmodi und Einstellungsebenen kann Vitrea nicht nachbilden, dann siehst du das fertige Bild.
+- **Musik machen:** eine kleine Drum Machine mit Zeitleiste, mit eingebauten oder eigenen Sounds. Speichern geht als WAV, MP3 oder Beat-Datei.
+- **Musik und Videos umwandeln:** Ganze Listen oder Ordner in ein anderes Format bringen, zum Beispiel MP4 in MOV oder WebM oder WAV in MP3. Die Originale bleiben unverändert. Bei AVI, WebM, WMV und MPG fallen eingebettete Untertitel weg, bei WAV und WMA das Cover.
+- **Öffnet fast alles:** rund 190 weitere Dateitypen. Dateien mit falscher oder fehlender Endung erkennt Vitrea am Inhalt. Nicht öffnen lassen sich kopiergeschützte Dateien, GIMP (XCF), große Photoshop-Dateien (PSB), EPS, CorelDRAW und RED-Kameradateien (R3D).
+- **ZIP-Dateien erstellen** aus Dateien und Ordnern.
+- **In Vaultify speichern:** Bearbeitete Lieder landen mit einem Klick im Musikordner von [Vaultify](https://github.com/Niveeyy/Vaultify). Der Knopf erscheint nur, wenn Vaultify installiert ist, die portable Fassung wird noch nicht gefunden.
 
-Version 1.5 gibt es für Windows. Mac und Linux bleiben vorerst bei 1.4 und bekommen die Neuheiten im Januar.
+Version 1.6 gibt es vorerst nur für Windows. Mac und Linux bleiben bei 1.4 und bekommen die Neuheiten später.
 
 ### Alles, was Vitrea kann
 
 - **Ansehen und abspielen:** Der Inhalt füllt das Fenster, die Bedienleisten schweben darüber und blenden sich aus. Fast alle gängigen Formate laufen ohne Zusatzprogramme, Videos über die Grafikkarte. Untertitel, Tempo, Einzelbilder und Bild-in-Bild sind dabei.
 - **Bilder bearbeiten:** zuschneiden, drehen, spiegeln, Größe und Farben ändern, Filter, Text und Zeichnungen.
+- **Lieder trennen:** Stimme und Musik einzeln hören und speichern, mit Karaoke. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (464 MB).
+- **Untertitel für jedes Video:** Mit Strg + F hört Vitrea zu und schreibt mit, samt Suche und Übersetzung ins Englische. Rechne mit einzelnen falschen Wörtern.
+- **Schwärzen und Bildinfos:** Geschwärztes ist in der gespeicherten Datei wirklich weg. Strg + I zeigt Datum, Kamera und Ort.
+- **Löschen beim Durchsehen:** Entf legt die Datei in den Papierkorb, Strg + Z holt sie zurück.
 - **Videos und Musik bearbeiten:** kürzen, Teile herausschneiden, Tempo und Lautstärke ändern, Ton als Musikdatei speichern. Wo es geht, ohne Qualitätsverlust.
 - **Hintergrund entfernen:** Ein Klick stellt das Motiv frei. Beim ersten Mal lädt Vitrea nach deiner Zustimmung ein KI-Modell (115 MB). Danach läuft alles ohne Internet. Kanten lassen sich mit dem Pinsel nachbessern.
 - **Videos verkleinern:** auf 10, 25, 50, 100, 500 MB oder eine eigene Größe. Vitrea zeigt vorher, was herauskommt, und warnt, wenn es unscharf würde. Die Originale bleiben.
 - **Weiterschauen:** Videos starten dort, wo du aufgehört hast. In den Einstellungen einschaltbar.
 - **PDF-Seiten bearbeiten:** drehen, durch Ziehen sortieren, mehrere Dateien zusammenfügen und Seiten einzeln speichern. Die gezeigte Seite speicherst du mit Strg + E als eigene PDF.
 - **Vorschau mit der Leertaste:** Datei im Explorer oder auf dem Desktop markieren und Leertaste drücken. In den Einstellungen einschaltbar. Auf dem Mac geht es mit ⌥ Leertaste, unter Linux in GNOME Dateien und Nemo.
-- **Dein Original** wird erst ersetzt, wenn du es bestätigst.
+- **Dein Original** wird erst ersetzt, wenn du es bestätigst. Die alte Fassung kommt vorher in den Papierkorb.
 - **Alben aufräumen:** Künstler, Album, Jahr, Genre und Cover für viele Lieder auf einmal ändern. Der Ton bleibt unverändert.
 - **Musik hören:** Wiedergabeliste mit Zufall, Wiederholen und M3U-Dateien (P), Mini-Player (I) und Equalizer mit zehn Reglern.
 - **Doppelte Bilder finden:** Vitrea zeigt Kopien nebeneinander, die beste Fassung zuerst. Was du auswählst, kommt erst nach einer Rückfrage in den Papierkorb.
