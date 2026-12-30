@@ -6,8 +6,22 @@
 </p>
 
 <p align="center">
-  <a href="#15">1.5</a> · <a href="#14-the-long-cut">1.4, the long cut</a> · <a href="#14">1.4</a> · <a href="#13">1.3</a> · <a href="#12">1.2</a> · <a href="#11">1.1</a> · <a href="#10">1.0</a> · <a href="#deutsch">Deutsch</a> · <a href="README.md"><b>Get Vitrea</b></a>
+  <a href="#16">1.6</a> · <a href="#15">1.5</a> · <a href="#14-the-long-cut">1.4, the long cut</a> · <a href="#14">1.4</a> · <a href="#13">1.3</a> · <a href="#12">1.2</a> · <a href="#11">1.1</a> · <a href="#10">1.0</a> · <a href="#deutsch">Deutsch</a> · <a href="README.md"><b>Get Vitrea</b></a>
 </p>
+
+<br>
+
+## 1.6
+
+<p align="center"><img src="images/trailer-16.webp" alt="Version 1.6, Layers. Beats. Almost any file. 70 seconds" width="100%"></p>
+
+**Layers. Beats. Almost any file.** Stack pictures, build your own beat, convert music and videos. The drum machine puts together the very beat you are hearing.
+
+**[▶ Play the trailer](https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.6.mp4)**
+
+[Download in full quality](https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.6.mp4) (MP4, 1080p60, 91 MB)
+
+<sub>Version 1.6 is only for Windows for now. Mac and Linux get the new features later.</sub>
 
 <br>
 
@@ -103,7 +117,7 @@ https://github.com/user-attachments/assets/7747d5a6-1f7a-4ab2-889c-82c03ff346ba
 
 ## Deutsch
 
-**Ton an, Vollbild an, zurücklehnen.** Hier laufen alle Trailer von Vitrea, der neueste zuerst: der zu 1.5, die lange und die kurze Fassung zu 1.4 und danach je einer zu 1.3, 1.2, 1.1 und 1.0. Als Erstes entstand der zu 1.1, am 25. Dezember 2026. Unter jedem Video kannst du es in voller Qualität herunterladen. Alle Bilder, Lieder und Videos darin sind eigens für Vitrea entstanden.
+**Ton an, Vollbild an, zurücklehnen.** Hier laufen alle Trailer von Vitrea, der neueste zuerst: der zu 1.6, der zu 1.5, die lange und die kurze Fassung zu 1.4 und danach je einer zu 1.3, 1.2, 1.1 und 1.0. Als Erstes entstand der zu 1.1, am 25. Dezember 2026. Unter jedem Video kannst du es in voller Qualität herunterladen. Alle Bilder, Lieder und Videos darin sind eigens für Vitrea entstanden.
 
 Der Trailer zu 1.1 nennt Screenshots und Texterkennung für alle drei Systeme, der zu 1.2 zeigt beides und dazu die Vorschau mit der Leertaste. Unter Linux gibt es das alles erst ab Version 1.4.
 
