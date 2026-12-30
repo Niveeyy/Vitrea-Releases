@@ -13,13 +13,13 @@
 
 ## 1.5
 
-<p align="center"><img src="images/trailer-15.webp" alt="Version 1.5, Split songs. Search videos. 72 seconds" width="100%"></p>
+<p align="center"><img src="images/trailer-15.webp" alt="Version 1.5, Split songs. Search videos. 73 seconds" width="100%"></p>
 
 **Split songs. Search videos.** Vocals and music come apart, videos get subtitles you can search, and what you black out is gone for good.
 
 **[▶ Play the trailer](https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4)**
 
-[Download in full quality](https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4) (MP4, 1080p60, 84 MB)
+[Download in full quality](https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4) (MP4, 1080p60, 95 MB)
 
 <br>
 

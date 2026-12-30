@@ -17,7 +17,7 @@
   <a href="#install">Install</a> · <a href="#what-works-where">Windows, Linux, Mac: what works where</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="https://github.com/Niveeyy/Vitrea-Releases/releases">All versions</a> · <a href="#deutsch"><b>Deutsch</b></a>
 </p>
 
-<p align="center"><a href="https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4"><img src="images/trailer-15.webp" alt="Play the trailer for version 1.5, 72 seconds" width="100%"></a></p>
+<p align="center"><a href="https://github.com/Niveeyy/Vitrea-Releases/releases/download/trailers/Vitrea-Trailer-1.5.mp4"><img src="images/trailer-15.webp" alt="Play the trailer for version 1.5, 73 seconds" width="100%"></a></p>
 
 <p align="center"><a href="TRAILERS.md"><img src="images/trailers.webp" alt="Trailers for 1.0, 1.1, 1.2, 1.3, 1.4 and 1.5" width="100%"></a></p>
 
